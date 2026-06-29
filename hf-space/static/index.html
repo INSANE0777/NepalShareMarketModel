@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEPSE Predictor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .card { background: #1e1e2e; border: 1px solid #313244; }
+        .bg-main { background: #11111b; }
+        .bg-surface { background: #1e1e2e; }
+        .bg-input { background: #313244; }
+        .border-subtle { border-color: #313244; }
+        .hover-row:hover { background: #181825; }
+        .pulse { animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #1e1e2e; }
+        ::-webkit-scrollbar-thumb { background: #45475a; border-radius: 3px; }
+        canvas { max-height: 280px; }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: { extend: { colors: {
+                base: '#11111b', surface: '#1e1e2e', overlay: '#313244',
+                text: '#cdd6f4', subtext: '#a6adc8', muted: '#6c7086',
+                green: '#22c55e', red: '#ef4444', blue: '#89b4fa',
+                yellow: '#f9e2af', mauve: '#cba6f7', teal: '#94e2d5',
+            }}}
+        }
+    </script>
+</head>
+<body class="bg-main text-text min-h-screen">
+
+<header class="border-b border-subtle px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded bg-mauve/20 flex items-center justify-center">
+            <span class="text-mauve font-bold text-sm">N</span>
+        </div>
+        <h1 class="text-lg font-semibold">NEPSE Predictor</h1>
+        <span class="text-xs text-muted bg-overlay px-2 py-0.5 rounded">v1.0</span>
+    </div>
+    <div class="flex items-center gap-4">
+        <div id="status-dot" class="w-2 h-2 rounded-full bg-green pulse"></div>
+        <span id="status-text" class="text-sm text-muted">Loading...</span>
+        <span id="clock" class="text-sm text-muted"></span>
+    </div>
+</header>
+
+<div class="px-6 py-4 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="card rounded-lg p-4">
+        <div class="text-muted text-xs uppercase tracking-wide">Stocks</div>
+        <div class="text-2xl font-bold mt-1" id="stat-stocks">—</div>
+    </div>
+    <div class="card rounded-lg p-4">
+        <div class="text-muted text-xs uppercase tracking-wide">Models</div>
+        <div class="text-2xl font-bold mt-1" id="stat-models">—</div>
+    </div>
+    <div class="card rounded-lg p-4">
+        <div class="text-muted text-xs uppercase tracking-wide">Accuracy</div>
+        <div class="text-2xl font-bold mt-1" id="stat-accuracy">—</div>
+    </div>
+    <div class="card rounded-lg p-4">
+        <div class="text-muted text-xs uppercase tracking-wide">Uptime</div>
+        <div class="text-2xl font-bold mt-1" id="stat-uptime">—</div>
+    </div>
+</div>
+
+<div class="px-6 flex gap-1 border-b border-subtle">
+    <button onclick="showTab('scan')" class="tab-btn px-4 py-2 text-sm font-medium border-b-2 border-mauve text-mauve" data-tab="scan">Scan</button>
+    <button onclick="showTab('charts')" class="tab-btn px-4 py-2 text-sm font-medium border-b-2 border-transparent text-muted hover:text-text" data-tab="charts">Charts</button>
+    <button onclick="showTab('history')" class="tab-btn px-4 py-2 text-sm font-medium border-b-2 border-transparent text-muted hover:text-text" data-tab="history">History</button>
+    <button onclick="showTab('models')" class="tab-btn px-4 py-2 text-sm font-medium border-b-2 border-transparent text-muted hover:text-text" data-tab="models">Models</button>
+</div>
+
+<div class="px-6 py-4">
+
+    <!-- SCAN TAB -->
+    <div id="tab-scan">
+        <div class="flex items-center gap-4 mb-4">
+            <select id="scan-horizon" class="bg-input border border-subtle rounded px-3 py-1.5 text-sm">
+                <option value="1">1 Day</option>
+                <option value="2">2 Days</option>
+                <option value="3">3 Days</option>
+                <option value="5" selected>5 Days</option>
+                <option value="10">10 Days</option>
+                <option value="14">14 Days</option>
+                <option value="21">21 Days</option>
+            </select>
+            <input id="scan-search" type="text" placeholder="Search symbol..." class="bg-input border border-subtle rounded px-3 py-1.5 text-sm w-48">
+            <select id="scan-filter" class="bg-input border border-subtle rounded px-3 py-1.5 text-sm">
+                <option value="all">All</option>
+                <option value="UP">UP only</option>
+                <option value="DOWN">DOWN only</option>
+            </select>
+            <button onclick="runScan()" class="bg-mauve hover:bg-mauve/80 text-base px-4 py-1.5 rounded text-sm font-medium transition" id="scan-btn">Scan</button>
+            <span id="scan-status" class="text-sm text-muted"></span>
+        </div>
+        <div id="scan-stats" class="hidden mb-4 grid grid-cols-4 gap-3">
+            <div class="bg-surface rounded p-3 text-center"><div class="text-muted text-xs">Total</div><div class="text-lg font-bold" id="ss-total">0</div></div>
+            <div class="bg-surface rounded p-3 text-center"><div class="text-xs text-green">UP</div><div class="text-lg font-bold text-green" id="ss-up">0</div></div>
+            <div class="bg-surface rounded p-3 text-center"><div class="text-xs text-red">DOWN</div><div class="text-lg font-bold text-red" id="ss-down">0</div></div>
+            <div class="bg-surface rounded p-3 text-center"><div class="text-muted text-xs">Avg Conf</div><div class="text-lg font-bold" id="ss-conf">0%</div></div>
+        </div>
+        <div class="overflow-x-auto">
+            <table class="w-full text-sm">
+                <thead><tr class="text-muted text-xs border-b border-subtle">
+                    <th class="text-left py-2 px-3 cursor-pointer hover:text-text" onclick="sortTable('symbol')">Symbol ↕</th>
+                    <th class="text-right py-2 px-3 cursor-pointer hover:text-text" onclick="sortTable('last_price')">Price ↕</th>
+                    <th class="text-center py-2 px-3 cursor-pointer hover:text-text" onclick="sortTable('predicted_direction')">Signal ↕</th>
+                    <th class="text-right py-2 px-3 cursor-pointer hover:text-text" onclick="sortTable('confidence')">Confidence ↕</th>
+                    <th class="text-right py-2 px-3 cursor-pointer hover:text-text" onclick="sortTable('predicted_return')">Return ↕</th>
+                    <th class="text-right py-2 px-3 cursor-pointer hover:text-text" onclick="sortTable('predicted_price')">Target ↕</th>
+                </tr></thead>
+                <tbody id="scan-body"><tr><td colspan="6" class="text-center py-8 text-muted">Click "Scan" to predict all stocks</td></tr></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- CHARTS TAB -->
+    <div id="tab-charts" class="hidden">
+        <div id="charts-empty" class="text-center py-12 text-muted hidden">Run a scan first to see charts</div>
+        <div id="charts-content">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-4">
+            <div class="card rounded-lg p-4"><div class="text-sm font-medium mb-3">Signal Distribution</div><canvas id="chart-pie"></canvas></div>
+            <div class="card rounded-lg p-4"><div class="text-sm font-medium mb-3">Confidence Histogram</div><canvas id="chart-confidence"></canvas></div>
+            <div class="card rounded-lg p-4"><div class="text-sm font-medium mb-3">Predicted Returns</div><canvas id="chart-returns"></canvas></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="card rounded-lg p-4"><div class="text-sm font-medium mb-3">Model Accuracy by Horizon</div><canvas id="chart-accuracy"></canvas></div>
+            <div class="card rounded-lg p-4"><div class="text-sm font-medium mb-3">Price vs Predicted Return</div><canvas id="chart-scatter"></canvas></div>
+        </div>
+        </div>
+    </div>
+
+    <!-- HISTORY TAB -->
+    <div id="tab-history" class="hidden">
+        <div class="flex items-center gap-4 mb-4">
+            <input id="history-search" type="text" placeholder="Search symbol..." class="bg-input border border-subtle rounded px-3 py-1.5 text-sm w-48" oninput="filterHistory()">
+            <span class="text-sm text-muted">Last 100 predictions</span>
+        </div>
+        <div class="overflow-x-auto">
+            <table class="w-full text-sm">
+                <thead><tr class="text-muted text-xs border-b border-subtle">
+                    <th class="text-left py-2 px-3">Time</th>
+                    <th class="text-left py-2 px-3">Symbol</th>
+                    <th class="text-center py-2 px-3">Horizon</th>
+                    <th class="text-center py-2 px-3">Signal</th>
+                    <th class="text-right py-2 px-3">Confidence</th>
+                    <th class="text-right py-2 px-3">Return</th>
+                </tr></thead>
+                <tbody id="history-body"><tr><td colspan="6" class="text-center py-8 text-muted">No history yet</td></tr></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- MODELS TAB -->
+    <div id="tab-models" class="hidden">
+        <div id="models-content"><div class="text-center py-8 text-muted">Loading model info...</div></div>
+    </div>
+</div>
+
+<script>
+const API = window.location.origin;
+let scanData = [], historyData = [], sortKey = 'confidence', sortDir = -1;
+let charts = {};
+
+// Chart.js defaults for dark theme
+Chart.defaults.color = '#6c7086';
+Chart.defaults.borderColor = '#313244';
+Chart.defaults.font.family = 'Inter';
+
+function destroyCharts() { Object.values(charts).forEach(c => c.destroy()); charts = {}; }
+
+function updateClock() {
+    document.getElementById('clock').textContent = new Date().toLocaleTimeString('en-US', {hour12: false});
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+function showTab(name) {
+    document.querySelectorAll('[id^="tab-"]').forEach(t => t.classList.add('hidden'));
+    document.getElementById('tab-' + name).classList.remove('hidden');
+    document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('border-mauve', 'text-mauve');
+        b.classList.add('border-transparent', 'text-muted');
+    });
+    const btn = document.querySelector(`[data-tab="${name}"]`);
+    btn.classList.add('border-mauve', 'text-mauve');
+    btn.classList.remove('border-transparent', 'text-muted');
+    if (name === 'history') loadHistory();
+    if (name === 'models') loadModels();
+    if (name === 'charts') renderCharts();
+}
+
+async function checkHealth() {
+    try {
+        const r = await fetch(API + '/health');
+        const d = await r.json();
+        document.getElementById('status-dot').className = 'w-2 h-2 rounded-full bg-green pulse';
+        document.getElementById('status-text').textContent = `${d.models_loaded} models, ${d.stocks_available} stocks`;
+        document.getElementById('stat-stocks').textContent = d.stocks_available;
+        document.getElementById('stat-models').textContent = d.models_loaded;
+        document.getElementById('stat-uptime').textContent = d.uptime < 60 ? Math.round(d.uptime)+'s' : d.uptime < 3600 ? Math.round(d.uptime/60)+'m' : (d.uptime/3600).toFixed(1)+'h';
+    } catch(e) {
+        document.getElementById('status-dot').className = 'w-2 h-2 rounded-full bg-red';
+        document.getElementById('status-text').textContent = 'Offline';
+    }
+}
+
+async function runScan() {
+    const btn = document.getElementById('scan-btn');
+    const status = document.getElementById('scan-status');
+    btn.disabled = true; btn.textContent = 'Scanning...';
+    try {
+        const r = await fetch(`${API}/scan?days=${document.getElementById('scan-horizon').value}`);
+        const d = await r.json();
+        scanData = d.results || [];
+        renderScan();
+        document.getElementById('scan-stats').classList.remove('hidden');
+        document.getElementById('ss-total').textContent = scanData.length;
+        document.getElementById('ss-up').textContent = scanData.filter(r => r.predicted_direction === 'UP').length;
+        document.getElementById('ss-down').textContent = scanData.filter(r => r.predicted_direction === 'DOWN').length;
+        document.getElementById('ss-conf').textContent = (scanData.reduce((s,r) => s+r.confidence, 0) / scanData.length * 100).toFixed(1) + '%';
+        status.textContent = `Done in ${d.latency_seconds}s`;
+    } catch(e) { status.textContent = 'Error: ' + e.message; }
+    btn.disabled = false; btn.textContent = 'Scan';
+}
+
+function renderScan() {
+    const search = document.getElementById('scan-search').value.toUpperCase();
+    const filter = document.getElementById('scan-filter').value;
+    let data = scanData.filter(r => (!search || r.symbol.includes(search)) && (filter === 'all' || r.predicted_direction === filter));
+    data.sort((a, b) => { let va = a[sortKey], vb = b[sortKey]; return sortKey === 'symbol' ? sortDir * String(va).localeCompare(vb) : sortDir * ((va||0) - (vb||0)); });
+    const body = document.getElementById('scan-body');
+    if (!data.length) { body.innerHTML = '<tr><td colspan="6" class="text-center py-8 text-muted">No results</td></tr>'; return; }
+    body.innerHTML = data.map(r => `<tr class="hover-row border-b border-subtle/50">
+        <td class="py-2 px-3 font-medium">${r.symbol}</td>
+        <td class="py-2 px-3 text-right">Rs. ${r.last_price.toFixed(1)}</td>
+        <td class="py-2 px-3 text-center"><span class="px-2 py-0.5 rounded text-xs font-medium ${r.predicted_direction==='UP'?'bg-green/10 text-green':'bg-red/10 text-red'}">${r.predicted_direction}</span></td>
+        <td class="py-2 px-3 text-right">${(r.confidence*100).toFixed(1)}%</td>
+        <td class="py-2 px-3 text-right ${r.predicted_return>0?'text-green':'text-red'}">${(r.predicted_return*100).toFixed(2)}%</td>
+        <td class="py-2 px-3 text-right">Rs. ${r.predicted_price.toFixed(1)}</td>
+    </tr>`).join('');
+}
+
+function sortTable(key) { if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = -1; } renderScan(); }
+document.getElementById('scan-search').addEventListener('input', renderScan);
+document.getElementById('scan-filter').addEventListener('change', renderScan);
+
+// ─── CHARTS ───
+function renderCharts() {
+    destroyCharts();
+    const empty = document.getElementById('charts-empty');
+    const content = document.getElementById('charts-content');
+    if (!scanData.length) {
+        empty.classList.remove('hidden');
+        content.classList.add('hidden');
+        loadAccuracyChart(); // still show model accuracy
+        return;
+    }
+    empty.classList.add('hidden');
+    content.classList.remove('hidden');
+
+    const upCount = scanData.filter(r => r.predicted_direction === 'UP').length;
+    const downCount = scanData.length - upCount;
+
+    // 1. Pie chart — Signal Distribution
+    charts.pie = new Chart(document.getElementById('chart-pie'), {
+        type: 'doughnut',
+        data: {
+            labels: ['UP', 'DOWN'],
+            datasets: [{ data: [upCount, downCount], backgroundColor: ['#22c55e', '#ef4444'], borderWidth: 0 }]
+        },
+        options: { responsive: true, plugins: { legend: { position: 'bottom', labels: { padding: 16 } } }, cutout: '60%' }
+    });
+
+    // 2. Confidence histogram
+    const bins = [0, 0, 0, 0, 0]; // 50-55, 55-60, 60-65, 65-70, 70+
+    scanData.forEach(r => {
+        const c = r.confidence * 100;
+        if (c >= 70) bins[4]++;
+        else if (c >= 65) bins[3]++;
+        else if (c >= 60) bins[2]++;
+        else if (c >= 55) bins[1]++;
+        else bins[0]++;
+    });
+    charts.conf = new Chart(document.getElementById('chart-confidence'), {
+        type: 'bar',
+        data: {
+            labels: ['50-55%', '55-60%', '60-65%', '65-70%', '70%+'],
+            datasets: [{ data: bins, backgroundColor: '#89b4fa', borderRadius: 4 }]
+        },
+        options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, grid: { color: '#313244' } }, x: { grid: { display: false } } } }
+    });
+
+    // 3. Returns distribution
+    const retBins = {};
+    scanData.forEach(r => {
+        const ret = (r.predicted_return * 100).toFixed(1);
+        const bucket = Math.floor(parseFloat(ret) * 2) / 2;
+        retBins[bucket] = (retBins[bucket] || 0) + 1;
+    });
+    const sortedKeys = Object.keys(retBins).map(Number).sort((a,b) => a-b);
+    charts.ret = new Chart(document.getElementById('chart-returns'), {
+        type: 'bar',
+        data: {
+            labels: sortedKeys.map(k => k + '%'),
+            datasets: [{ data: sortedKeys.map(k => retBins[k]), backgroundColor: sortedKeys.map(k => k >= 0 ? '#22c55e80' : '#ef444480'), borderRadius: 2 }]
+        },
+        options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, grid: { color: '#313244' } }, x: { grid: { display: false }, ticks: { maxTicksLimit: 12 } } } }
+    });
+
+    // 4. Model accuracy by horizon (from /models)
+    loadAccuracyChart();
+
+    // 5. Scatter: price vs return
+    charts.scatter = new Chart(document.getElementById('chart-scatter'), {
+        type: 'scatter',
+        data: {
+            datasets: [
+                { label: 'UP', data: scanData.filter(r=>r.predicted_direction==='UP').map(r=>({x:r.last_price, y:r.predicted_return*100})), backgroundColor: '#22c55e80', pointRadius: 3 },
+                { label: 'DOWN', data: scanData.filter(r=>r.predicted_direction==='DOWN').map(r=>({x:r.last_price, y:r.predicted_return*100})), backgroundColor: '#ef444480', pointRadius: 3 }
+            ]
+        },
+        options: { responsive: true, plugins: { legend: { position: 'bottom' } }, scales: { x: { title: { display: true, text: 'Price (Rs.)' }, grid: { color: '#313244' } }, y: { title: { display: true, text: 'Return %' }, grid: { color: '#313244' } } } }
+    });
+}
+
+async function loadAccuracyChart() {
+    try {
+        const r = await fetch(API + '/models');
+        const d = await r.json();
+        const models = d.models || {};
+        const horizons = Object.keys(models).sort((a,b) => parseInt(a)-parseInt(b));
+        const accs = horizons.map(h => (models[h].test_acc || 0) * 100);
+        charts.acc = new Chart(document.getElementById('chart-accuracy'), {
+            type: 'bar',
+            data: {
+                labels: horizons.map(h => h + 'd'),
+                datasets: [{ label: 'Accuracy %', data: accs, backgroundColor: accs.map(a => a >= 78 ? '#22c55e80' : a >= 75 ? '#89b4fa80' : '#f9e2af80'), borderRadius: 4 }]
+            },
+            options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { min: 60, max: 100, grid: { color: '#313244' } }, x: { grid: { display: false } } } }
+        });
+    } catch(e) {}
+}
+
+async function loadHistory() {
+    try {
+        const r = await fetch(API + '/logs?n=100');
+        historyData = (await r.json()).entries || [];
+        filterHistory();
+    } catch(e) {}
+}
+function filterHistory() {
+    const s = document.getElementById('history-search').value.toUpperCase();
+    const data = historyData.filter(r => !s || (r.symbol||'').includes(s));
+    const body = document.getElementById('history-body');
+    if (!data.length) { body.innerHTML = '<tr><td colspan="6" class="text-center py-8 text-muted">No history</td></tr>'; return; }
+    body.innerHTML = data.map(r => `<tr class="hover-row border-b border-subtle/50">
+        <td class="py-2 px-3 text-muted text-xs">${(r.timestamp||'').slice(0,19).replace('T',' ')}</td>
+        <td class="py-2 px-3 font-medium">${r.symbol}</td>
+        <td class="py-2 px-3 text-center">${r.horizon_days||1}d</td>
+        <td class="py-2 px-3 text-center"><span class="px-2 py-0.5 rounded text-xs ${r.predicted_direction==='UP'?'bg-green/10 text-green':'bg-red/10 text-red'}">${r.predicted_direction}</span></td>
+        <td class="py-2 px-3 text-right">${((r.confidence||0)*100).toFixed(1)}%</td>
+        <td class="py-2 px-3 text-right ${r.predicted_return>0?'text-green':'text-red'}">${((r.predicted_return||0)*100).toFixed(2)}%</td>
+    </tr>`).join('');
+}
+
+async function loadModels() {
+    try {
+        const r = await fetch(API + '/models');
+        const d = await r.json();
+        const models = d.models || {};
+        let html = '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">';
+        for (const [name, info] of Object.entries(models).sort((a,b) => parseInt(a[0])-parseInt(b[0]))) {
+            const acc = info.test_acc ? (info.test_acc*100).toFixed(1)+'%' : '—';
+            const accColor = info.test_acc >= 0.78 ? 'text-green' : info.test_acc >= 0.75 ? 'text-blue' : 'text-yellow';
+            html += `<div class="bg-surface rounded-lg p-4 hover-row">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="font-medium">${name} Horizon</span>
+                    <span class="text-sm font-bold ${accColor}">${acc}</span>
+                </div>
+                <div class="text-xs text-muted space-y-1">
+                    <div>Trained: ${(info.trained_at||'—').slice(0,16)}</div>
+                    <div>RMSE: ${(info.rmse||0).toFixed(4)} | MAE: ${(info.mae||0).toFixed(4)}</div>
+                </div>
+                ${info.top_features ? `<div class="mt-3 pt-2 border-t border-subtle">
+                    <div class="text-xs text-muted mb-1">Top features:</div>
+                    ${info.top_features.slice(0,3).map(([n,imp]) => `<div class="text-xs flex justify-between"><span class="text-subtext">${n}</span><span class="text-muted">${(imp*100).toFixed(1)}%</span></div>`).join('')}
+                </div>` : ''}
+            </div>`;
+        }
+        html += '</div>';
+        document.getElementById('models-content').innerHTML = html;
+    } catch(e) {
+        document.getElementById('models-content').innerHTML = '<div class="text-center py-8 text-red">Error loading models</div>';
+    }
+}
+
+checkHealth();
+setInterval(checkHealth, 30000);
+</script>
+</body>
+</html>

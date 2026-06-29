@@ -1,0 +1,798 @@
+{
+  "symbol": "OMPL",
+  "funda_table": {
+    "id": 1072579,
+    "symbol": "OMPL",
+    "sector_name": "MANUFACTURE",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": null,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": -0.027217380508326,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 0,
+    "funda_summary": 0.125,
+    "ltp": 1035,
+    "roe": 0,
+    "pe_ratio": -156.81172719406,
+    "pb_ratio": 10.614913930141,
+    "peg_ratio": null,
+    "graham_number": null,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 1,
+    "percent_change_daily": -1.8026565464896
+  },
+  "pe_ratio": -156.81172719406,
+  "pb_ratio": 10.614913930141,
+  "roe": 0,
+  "roa": -0.027217380508326,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": null,
+  "eps": -6.6002716666667,
+  "book_value": 97.504323333333,
+  "shares_outstanding": 6000000,
+  "mfi_14": 13.289210202491,
+  "52_week_high": 1561.37,
+  "52_week_low": 1035,
+  "stocksGenralInfo": {
+    "id": "OMPL",
+    "symbol": "OMPL",
+    "website": "https://ommegashreepharmaceuticals.com",
+    "email": "info@ommegashreepharmaceuticals.com",
+    "head_office_location": "Lakhe Chaur Marg, New Baneshwor-10. Kathmandu 44600, Nepal.",
+    "contact_no": "977-01-5244310",
+    "share_registrar": null,
+    "promoter_holding": "0.7",
+    "public_holding": "0.291",
+    "ceo": null,
+    "created_at": "2025-05-04T06:11:00.000000Z",
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p style=\"text-align: justify;\">Om Megashree Pharmaceuticals is an innovative Nepalese pharmaceutical company established in the year 2017. It started as a private limited company but changed to public limited in July 2022.</p><p style=\"text-align: justify;\">The ultra-modern manufacturing plant of Om Megashree Pharmaceuticals is located at Jugedi-29, Chitwan, Nepal covering a total area of 22044 sq ft, and houses sophisticated and advanced instruments and machineries for manufacturing and supplying a wide range of therapeutic dosage forms for human and veterinary care.</p><p style=\"text-align: justify;\">Currently, the plant produces Cardio Diabetic, Neuropsychiatric and other specialized groups of medicines in the dosage forms including but not limited to tablets, capsules, dry syrups, cream, ointments and eye/ear drops.</p><p style=\"text-align: justify;\">Om Megashree Pharmaceuticals aspires to develop and manufacture quality medicine and assist people to live healthier lives globally.</p>",
+    "end_of_lock_period": "2028-03-25",
+    "listed_date": "2025-04-30",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": null,
+    "normal_pay_back": 7.21,
+    "discount_pay_back": 9.75,
+    "installed_capacity": null,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9256
+  },
+  "promoter_holding": "0.7",
+  "public_holding": "0.291",
+  "listed_date": "2025-04-30",
+  "company_class": "G",
+  "sector_name": "MANUFACTURE",
+  "sector_pe_avg": 299.3930912453258,
+  "sector_pb_avg": 12.728722414650742,
+  "latest_eps": -9.1044288888889,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.29555160756902,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 201791540,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -39601630,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.35256231605147,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 139130260,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -40969930,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.058266599053743,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 585025940,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -6.6002716666667,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.13868714816893,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.19625019958716,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.027217380508326,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.05025957085115,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.36665024360347,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.13707769660043,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -12.812256666667,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 587912200,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -38436770,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 104832250,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -76873540,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 209664500,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.44712499120847,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.063533125913915,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.14209254048225,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -15.384733333333,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 600532950,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -23077100,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 51612190,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -92308400,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 206448760,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 277554950,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.014317216343771,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 8928360,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 277554950,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 8928360,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 623610050,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 1.48806,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.19697255285572,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.03216790044638,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.0063361934709323,
+      "financial_date": "2025-08-16"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.016222143642392,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.0074463449832268,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.035180468554518,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.21166133622375,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 1.67959333,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 621222460,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 7560060,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 214893670,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 10077559.98,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 286453262.11,
+      "financial_date": "2025-05-13"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2025-05-13"
+    }
+  ],
+  "roe_ttm": 0,
+  "revenuettm_yoy_growth": -0.29555160756902,
+  "revenue_ttm": 201791540,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "net_profit_ttm": -39601630,
+  "revenuetillqtr_yoy_growth": -0.35256231605147,
+  "revenue_till_qtr": 139130260,
+  "netprofitqtrly_yoy_growth": 0,
+  "net_profit_till_qtr": -40969930,
+  "bvps_yoy_growth": -0.058266599053743,
+  "bvps": 585025940,
+  "eps_yoy_growth": 0,
+  "eps_ttm": -6.6002716666667,
+  "asset_turnover_ttm": 0.13868714816893,
+  "net_margin_ttm": -0.19625019958716,
+  "roa_ttm": -0.027217380508326,
+  "financial_date": "2026-05-13",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": -91.162706960026,
+      "pb_ratio": 11.920147260084,
+      "ps": 33.772180881511,
+      "date": "2026-05-13"
+    },
+    {
+      "pe_ratio": -102.23803925252,
+      "pb_ratio": 13.368322684918,
+      "ps": 38.738738738739,
+      "date": "2026-02-13"
+    },
+    {
+      "pe_ratio": 759.37798207062,
+      "pb_ratio": 10.872178856002,
+      "ps": 24.427150886295,
+      "date": "2025-11-16"
+    },
+    {
+      "pe_ratio": 902.10072174509,
+      "pb_ratio": 12.915571197097,
+      "ps": 29.018158236057,
+      "date": "2025-08-16"
+    },
+    {
+      "pe_ratio": null,
+      "pb_ratio": null,
+      "ps": null,
+      "date": "2025-05-13"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "68",
+        "quantity": 47927
+      },
+      {
+        "broker": "100",
+        "quantity": 37340
+      },
+      {
+        "broker": "44",
+        "quantity": 15523
+      }
+    ],
+    "mutual_fund_hold": 64853
+  },
+  "stock_info": {
+    "symbol": "OMPL",
+    "type": "stock",
+    "full_name": "Om Megashree Pharmaceuticals Limited",
+    "sector": "Manufacturing And Processing",
+    "formatted_sector": "MANUFACTURE",
+    "created_at": "2025-01-23T05:18:15.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/January2025/SS2cS8fqtQDlVTpusLnI.png",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670388,
+      "symbol": "OMPL",
+      "today_price": 1035,
+      "percent_change": -1.8026565464896,
+      "volume": 3699,
+      "high": 1080,
+      "low": 1035,
+      "open": 1080,
+      "close": 1035,
+      "turn_over": 3885996,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 3699,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072579,
+      "symbol": "OMPL",
+      "sector_name": "MANUFACTURE",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": null,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": -0.027217380508326,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 0,
+      "funda_summary": 0.125,
+      "ltp": 1035,
+      "roe": 0,
+      "pe_ratio": -156.81172719406,
+      "pb_ratio": 10.614913930141,
+      "peg_ratio": null,
+      "graham_number": null,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 1,
+      "percent_change_daily": -1.8026565464896
+    },
+    "general_info": {
+      "id": "OMPL",
+      "symbol": "OMPL",
+      "website": "https://ommegashreepharmaceuticals.com",
+      "email": "info@ommegashreepharmaceuticals.com",
+      "head_office_location": "Lakhe Chaur Marg, New Baneshwor-10. Kathmandu 44600, Nepal.",
+      "contact_no": "977-01-5244310",
+      "share_registrar": null,
+      "promoter_holding": "0.7",
+      "public_holding": "0.291",
+      "ceo": null,
+      "created_at": "2025-05-04T06:11:00.000000Z",
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p style=\"text-align: justify;\">Om Megashree Pharmaceuticals is an innovative Nepalese pharmaceutical company established in the year 2017. It started as a private limited company but changed to public limited in July 2022.</p><p style=\"text-align: justify;\">The ultra-modern manufacturing plant of Om Megashree Pharmaceuticals is located at Jugedi-29, Chitwan, Nepal covering a total area of 22044 sq ft, and houses sophisticated and advanced instruments and machineries for manufacturing and supplying a wide range of therapeutic dosage forms for human and veterinary care.</p><p style=\"text-align: justify;\">Currently, the plant produces Cardio Diabetic, Neuropsychiatric and other specialized groups of medicines in the dosage forms including but not limited to tablets, capsules, dry syrups, cream, ointments and eye/ear drops.</p><p style=\"text-align: justify;\">Om Megashree Pharmaceuticals aspires to develop and manufacture quality medicine and assist people to live healthier lives globally.</p>",
+      "end_of_lock_period": "2028-03-25",
+      "listed_date": "2025-04-30",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": null,
+      "normal_pay_back": 7.21,
+      "discount_pay_back": 9.75,
+      "installed_capacity": null,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9256
+    }
+  }
+}

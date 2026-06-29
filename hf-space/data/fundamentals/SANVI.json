@@ -1,0 +1,689 @@
+{
+  "symbol": "SANVI",
+  "funda_table": {
+    "id": 1072582,
+    "symbol": "SANVI",
+    "sector_name": "HYDROPOWER",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": null,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": -0.027228563604811,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 0,
+    "funda_summary": 0.125,
+    "ltp": 650.5,
+    "roe": 0,
+    "pe_ratio": -76.575930598327,
+    "pb_ratio": 6.0481693304838,
+    "peg_ratio": null,
+    "graham_number": null,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 1,
+    "percent_change_daily": -1.4393939393939
+  },
+  "pe_ratio": -76.575930598327,
+  "pb_ratio": 6.0481693304838,
+  "roe": 0,
+  "roa": -0.027228563604811,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": null,
+  "eps": -8.4948363659091,
+  "book_value": 107.55320568182,
+  "shares_outstanding": 8800000,
+  "mfi_14": 13.474799937125,
+  "52_week_high": 1015,
+  "52_week_low": 394.9,
+  "stocksGenralInfo": {
+    "id": "SANVI",
+    "symbol": "SANVI",
+    "website": "https://www.sanvienergy.com/",
+    "email": "energysanvi513@gmail.com",
+    "head_office_location": "Metropark Building ,2nd floor,Lazimpat 02-Kathmandu",
+    "contact_no": "01-4515513",
+    "share_registrar": "Nepal SBI Merchant Banking Limited",
+    "promoter_holding": "0.5693",
+    "public_holding": "0.4307",
+    "ceo": null,
+    "created_at": "2025-07-20T06:19:00.000000Z",
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Sanvi Energy Ltd. was established in 2011 A.D. with a vision to promote hydropower generation in Nepal through private sectors investment. SANVI has been currently working for Jogmai Khola Small Hydroelectric Project 7.6 MW and Jogmai Cascade Hydroelectric Project (5.2 MW) which is located in Suryodaya Municipality ward no-10, 11 and Maijogmai Rural Municipality ward no-1, 3 and 4 and Ilam Municipality ward no-10 of Ilam District in the Eastern Development Region of Nepal.</p>",
+    "end_of_lock_period": null,
+    "listed_date": "2025-07-17",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": 206970440,
+    "normal_pay_back": 6.73,
+    "discount_pay_back": 11.1,
+    "installed_capacity": 7.6,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9263
+  },
+  "promoter_holding": "0.5693",
+  "public_holding": "0.4307",
+  "listed_date": "2025-07-17",
+  "company_class": "G",
+  "sector_name": "HYDROPOWER",
+  "sector_pe_avg": 45.49779556032155,
+  "sector_pb_avg": 6.270545540169698,
+  "latest_eps": -8.4969612121212,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 155415536.4,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -74754560.02,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 116590800,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -56079940,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 946468210,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -8.4948363659091,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.056608477354573,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.48099798611897,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.027228563604811,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.033310140544927,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.3542156602769,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.094039152641888,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -10.060834090909,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 958280490,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -44267670,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 124973780,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -88535340,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 249947560,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-03-27"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 38123090,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.14649622835451,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.055277963906698,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.34423764269422,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.16058082281199,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 17.328677272727,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 1040930280,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 110746430,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 152492360,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 442985720,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.027565348828422,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 231184790,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 27642730,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 231184790,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 27642730,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 1002807190,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 3.1412193181818,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.084242738625349,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.11956984713397,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.01007289137958,
+      "financial_date": "2025-08-15"
+    }
+  ],
+  "revenuettm_yoy_growth": 0,
+  "revenue_ttm": 155415536.4,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "net_profit_ttm": -74754560.02,
+  "revenuetillqtr_yoy_growth": 0,
+  "revenue_till_qtr": 116590800,
+  "netprofitqtrly_yoy_growth": 0,
+  "net_profit_till_qtr": -56079940,
+  "roe_ttm": 0,
+  "bvps_yoy_growth": 0,
+  "bvps": 946468210,
+  "eps_yoy_growth": 0,
+  "eps_ttm": -8.4948363659091,
+  "asset_turnover_ttm": 0.056608477354573,
+  "net_margin_ttm": -0.48099798611897,
+  "roa_ttm": -0.027228563604811,
+  "financial_date": "2026-05-13",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": -67.737922506426,
+      "pb_ratio": 6.2582929138004,
+      "ps": 24.080985915493,
+      "date": "2026-05-13"
+    },
+    {
+      "pe_ratio": -82.498130125214,
+      "pb_ratio": 7.6219855002998,
+      "ps": 29.225352112676,
+      "date": "2026-03-27"
+    },
+    {
+      "pe_ratio": 181.93572053122,
+      "pb_ratio": 5.0151216007935,
+      "ps": 21.754853444994,
+      "date": "2025-11-16"
+    },
+    {
+      "pe_ratio": 214.48359116484,
+      "pb_ratio": 5.9123150084315,
+      "ps": 25.646745336886,
+      "date": "2025-08-15"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "33",
+        "quantity": 70943
+      },
+      {
+        "broker": "77",
+        "quantity": 30984
+      },
+      {
+        "broker": "50",
+        "quantity": 27107
+      }
+    ],
+    "mutual_fund_hold": 12615
+  },
+  "stock_info": {
+    "symbol": "SANVI",
+    "type": "stock",
+    "full_name": "Sanvi Energy Limited",
+    "sector": "Hydro Power",
+    "formatted_sector": "HYDROPOWER",
+    "created_at": "2025-04-21T06:24:15.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/April2025/2QBpDizCKqCnxrwdAblf.png",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670386,
+      "symbol": "SANVI",
+      "today_price": 650.5,
+      "percent_change": -1.4393939393939,
+      "volume": 10305,
+      "high": 665,
+      "low": 646,
+      "open": 657,
+      "close": 650.5,
+      "turn_over": 6720264.5,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 10305,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072582,
+      "symbol": "SANVI",
+      "sector_name": "HYDROPOWER",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": null,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": -0.027228563604811,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 0,
+      "funda_summary": 0.125,
+      "ltp": 650.5,
+      "roe": 0,
+      "pe_ratio": -76.575930598327,
+      "pb_ratio": 6.0481693304838,
+      "peg_ratio": null,
+      "graham_number": null,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 1,
+      "percent_change_daily": -1.4393939393939
+    },
+    "general_info": {
+      "id": "SANVI",
+      "symbol": "SANVI",
+      "website": "https://www.sanvienergy.com/",
+      "email": "energysanvi513@gmail.com",
+      "head_office_location": "Metropark Building ,2nd floor,Lazimpat 02-Kathmandu",
+      "contact_no": "01-4515513",
+      "share_registrar": "Nepal SBI Merchant Banking Limited",
+      "promoter_holding": "0.5693",
+      "public_holding": "0.4307",
+      "ceo": null,
+      "created_at": "2025-07-20T06:19:00.000000Z",
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Sanvi Energy Ltd. was established in 2011 A.D. with a vision to promote hydropower generation in Nepal through private sectors investment. SANVI has been currently working for Jogmai Khola Small Hydroelectric Project 7.6 MW and Jogmai Cascade Hydroelectric Project (5.2 MW) which is located in Suryodaya Municipality ward no-10, 11 and Maijogmai Rural Municipality ward no-1, 3 and 4 and Ilam Municipality ward no-10 of Ilam District in the Eastern Development Region of Nepal.</p>",
+      "end_of_lock_period": null,
+      "listed_date": "2025-07-17",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": 206970440,
+      "normal_pay_back": 6.73,
+      "discount_pay_back": 11.1,
+      "installed_capacity": 7.6,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9263
+    }
+  },
+  "dividends": [
+    {
+      "fiscal_year": "2079/2080",
+      "bonus_share": "",
+      "cash_dividend": 5.25,
+      "total_dividend": 5.25,
+      "book_closure_date": ""
+    }
+  ]
+}

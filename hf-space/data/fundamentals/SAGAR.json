@@ -1,0 +1,562 @@
+{
+  "symbol": "SAGAR",
+  "funda_table": {
+    "id": 1072585,
+    "symbol": "SAGAR",
+    "sector_name": "MANUFACTURE",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": null,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": -0.031914658880826,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 0,
+    "funda_summary": 0.125,
+    "ltp": 1570,
+    "roe": 0,
+    "pe_ratio": -241.84006926239,
+    "pb_ratio": 12.3547675033,
+    "peg_ratio": null,
+    "graham_number": null,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 1,
+    "percent_change_daily": 1.8818948734588
+  },
+  "pe_ratio": -241.84006926239,
+  "pb_ratio": 12.3547675033,
+  "roe": 0,
+  "roa": -0.031914658880826,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": null,
+  "eps": -6.4918936088154,
+  "book_value": 127.07645041322,
+  "shares_outstanding": 7260000,
+  "mfi_14": 46.041037102357,
+  "52_week_high": 2360,
+  "52_week_low": 351.4,
+  "stocksGenralInfo": {
+    "id": "SAGAR",
+    "symbol": "SAGAR",
+    "website": "https://www.sagardistilleries.com/",
+    "email": null,
+    "head_office_location": null,
+    "contact_no": null,
+    "share_registrar": "Muktinath Capital Limited",
+    "promoter_holding": "0.8",
+    "public_holding": "0.2",
+    "ceo": null,
+    "created_at": "2025-11-10T05:15:00.000000Z",
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Sagar Distillery Ltd. (estd. 2014), is modern manufacturer of high-quality spirits with products in the Whiskey, Vodka and Gin segments. The Company meticulously craft every product with inputs from a diverse array of industry experts to deliver an uncompromising consumer experience. Currently, the Company offer one product in the ultra premium segment and three products in the mass market.</p>",
+    "end_of_lock_period": "2028-09-20",
+    "listed_date": "2025-11-06",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": null,
+    "normal_pay_back": 9,
+    "discount_pay_back": 11,
+    "installed_capacity": null,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9294
+  },
+  "promoter_holding": "0.8",
+  "public_holding": "0.2",
+  "listed_date": "2025-11-06",
+  "company_class": "G",
+  "sector_name": "MANUFACTURE",
+  "sector_pe_avg": -241.40954177160305,
+  "sector_pb_avg": 14.038986544369664,
+  "latest_eps": -6.4935175390266,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 258672422.39,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -47131147.6,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 194052830,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -35357200,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 922575030,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -6.4918936088154,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.17515894568317,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.18220399053186,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.031914658880826,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -52316200,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.04383992425198,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.20248577078061,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.21650866667308,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -7.20608815427,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 931774140,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -26158100,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 129184880,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 258369760,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 239883360,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -61295680,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 59970840,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -15323920,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 944682450,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -8.4429311294766,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.17441385463529,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.25552285077214,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.044566725350566,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    }
+  ],
+  "revenuettm_yoy_growth": 0,
+  "revenue_ttm": 258672422.39,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "net_profit_ttm": -47131147.6,
+  "revenuetillqtr_yoy_growth": 0,
+  "revenue_till_qtr": 194052830,
+  "netprofitqtrly_yoy_growth": 0,
+  "net_profit_till_qtr": -35357200,
+  "bvps_yoy_growth": 0,
+  "bvps": 922575030,
+  "eps_yoy_growth": 0,
+  "eps_ttm": -6.4918936088154,
+  "asset_turnover_ttm": 0.17515894568317,
+  "net_margin_ttm": -0.18220399053186,
+  "roa_ttm": -0.031914658880826,
+  "roe_ttm": 0,
+  "financial_date": "2026-05-13",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": -232.8586556363,
+      "pb_ratio": 13.074284289538,
+      "ps": 47.482438887328,
+      "date": "2026-05-13"
+    },
+    {
+      "pe_ratio": -232.7390772074,
+      "pb_ratio": 15.101264980629,
+      "ps": 60.956416464891,
+      "date": "2026-02-12"
+    },
+    {
+      "pe_ratio": null,
+      "pb_ratio": null,
+      "ps": null,
+      "date": "2025-11-16"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "58",
+        "quantity": 122400
+      },
+      {
+        "broker": "32",
+        "quantity": 15331
+      },
+      {
+        "broker": "25",
+        "quantity": 14438
+      }
+    ],
+    "mutual_fund_hold": 39304
+  },
+  "stock_info": {
+    "symbol": "SAGAR",
+    "type": "stock",
+    "full_name": "Sagar Distillery Limited",
+    "sector": "Manufacturing And Processing",
+    "formatted_sector": "MANUFACTURE",
+    "created_at": "2025-08-13T05:07:01.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stocks-v2/Aug2025/01K2GX64N5NHK5V1JPKJM5YBZP.png",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670400,
+      "symbol": "SAGAR",
+      "today_price": 1570,
+      "percent_change": 1.8818948734588,
+      "volume": 8412,
+      "high": 1578,
+      "low": 1517,
+      "open": 1517,
+      "close": 1570,
+      "turn_over": 13114487.8,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 8412,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072585,
+      "symbol": "SAGAR",
+      "sector_name": "MANUFACTURE",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": null,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": -0.031914658880826,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 0,
+      "funda_summary": 0.125,
+      "ltp": 1570,
+      "roe": 0,
+      "pe_ratio": -241.84006926239,
+      "pb_ratio": 12.3547675033,
+      "peg_ratio": null,
+      "graham_number": null,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 1,
+      "percent_change_daily": 1.8818948734588
+    },
+    "general_info": {
+      "id": "SAGAR",
+      "symbol": "SAGAR",
+      "website": "https://www.sagardistilleries.com/",
+      "email": null,
+      "head_office_location": null,
+      "contact_no": null,
+      "share_registrar": "Muktinath Capital Limited",
+      "promoter_holding": "0.8",
+      "public_holding": "0.2",
+      "ceo": null,
+      "created_at": "2025-11-10T05:15:00.000000Z",
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Sagar Distillery Ltd. (estd. 2014), is modern manufacturer of high-quality spirits with products in the Whiskey, Vodka and Gin segments. The Company meticulously craft every product with inputs from a diverse array of industry experts to deliver an uncompromising consumer experience. Currently, the Company offer one product in the ultra premium segment and three products in the mass market.</p>",
+      "end_of_lock_period": "2028-09-20",
+      "listed_date": "2025-11-06",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": null,
+      "normal_pay_back": 9,
+      "discount_pay_back": 11,
+      "installed_capacity": null,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9294
+    }
+  }
+}

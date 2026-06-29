@@ -1,0 +1,444 @@
+{
+  "symbol": "SYPNL",
+  "funda_table": {
+    "id": 1072591,
+    "symbol": "SYPNL",
+    "sector_name": "MANUFACTURE",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": 14.734673327456,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 1,
+    "roa": 0.02346199155024,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 2,
+    "funda_summary": 0.25,
+    "ltp": 1367,
+    "roe": 0.028268070825736,
+    "pe_ratio": 443.91610831508,
+    "pb_ratio": 12.548651990537,
+    "peg_ratio": null,
+    "graham_number": 86.878193881197,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 2,
+    "percent_change_daily": -2.0071684587814
+  },
+  "pe_ratio": 443.91610831508,
+  "pb_ratio": 12.548651990537,
+  "roe": 0.028268070825736,
+  "roa": 0.02346199155024,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": 86.878193881197,
+  "eps": 3.0794106688053,
+  "book_value": 108.93600372621,
+  "shares_outstanding": 13081371,
+  "mfi_14": 46.566264760945,
+  "52_week_high": 2132,
+  "52_week_low": 351.7,
+  "stocksGenralInfo": {
+    "id": "SYPNL",
+    "symbol": "SYPNL",
+    "website": "https://synepal.com/",
+    "email": "synepal34@gmail.com",
+    "head_office_location": "Tinkune 32, Subidanagar",
+    "contact_no": "01-4111704",
+    "share_registrar": "Prabhu Capital Limited",
+    "promoter_holding": "0.6",
+    "public_holding": "0.3686",
+    "ceo": null,
+    "created_at": "2025-12-10T07:03:00.000000Z",
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p style=\"text-align: justify;\">SY Panel Nepal Ltd., a leading panel manufacturing company in Nepal and a subsidiary of SY CO. LTD. based in South Korea specializes in producing high-quality EPS and PUF sandwich panels, offering intelligent and innovative building solutions. The Company\u2019s panels are not only cost-effective but also robust and efficient, featuring exceptional insulation properties suitable for extremely hot or cold climates.</p><p style=\"text-align: justify;\">The core strengths of the Company lies in providing comprehensive solutions for earthquake-resistant structures, guiding from the initial design phase to the final construction, ensuring safety and reliability.</p><p style=\"text-align: justify;\">In addition to the exceptional sandwich panels, SY Panel Nepal offers a diverse range of supplementary materials essential for panel constructions in Nepal, including Korean Sandwich panels, UPVC Windows, Steel doors, and more.</p><p></p>",
+    "end_of_lock_period": "2028-11-15",
+    "listed_date": "2025-12-09",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": "2026-05-12",
+    "per_mega_watt_cost": null,
+    "normal_pay_back": null,
+    "discount_pay_back": null,
+    "installed_capacity": null,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9303
+  },
+  "promoter_holding": "0.6",
+  "public_holding": "0.3686",
+  "listed_date": "2025-12-09",
+  "company_class": "G",
+  "sector_name": "MANUFACTURE",
+  "sector_pe_avg": 1109.8614315992133,
+  "sector_pb_avg": 15.070020850525934,
+  "latest_eps": 3.0801827628384,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.028268070825736,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.02346199155024,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.056930634360985,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.41211540699639,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 3.0794106688053,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 1425032280,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 30219740,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 530816850,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 40282913.42,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 707578861.05,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.010975983584028,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.0091966441403739,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.025245708232487,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.36428544827034,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 1.2034319644325,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 1434271460,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 7871270,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 311786460,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 15742540,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 623572920,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    }
+  ],
+  "revenuettm_yoy_growth": 0,
+  "roe_ttm": 0.028268070825736,
+  "roa_ttm": 0.02346199155024,
+  "net_margin_ttm": 0.056930634360985,
+  "asset_turnover_ttm": 0.41211540699639,
+  "eps_ttm": 3.0794106688053,
+  "eps_yoy_growth": 0,
+  "bvps": 1425032280,
+  "bvps_yoy_growth": 0,
+  "net_profit_till_qtr": 30219740,
+  "netprofitqtrly_yoy_growth": 0,
+  "revenue_till_qtr": 530816850,
+  "revenuetillqtr_yoy_growth": 0,
+  "net_profit_ttm": 40282913.42,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "revenue_ttm": 707578861.05,
+  "financial_date": "2026-05-13",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": 1295.3785889634,
+      "pb_ratio": 14.218054127564,
+      "ps": 31.25655548563,
+      "date": "2026-05-13"
+    },
+    {
+      "pe_ratio": null,
+      "pb_ratio": null,
+      "ps": null,
+      "date": "2026-02-12"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "28",
+        "quantity": 253474
+      },
+      {
+        "broker": "60",
+        "quantity": 55933
+      },
+      {
+        "broker": "76",
+        "quantity": 46197
+      }
+    ],
+    "mutual_fund_hold": 133213
+  },
+  "stock_info": {
+    "symbol": "SYPNL",
+    "type": "stock",
+    "full_name": "SY Panel Nepal Limited",
+    "sector": "Manufacturing And Processing",
+    "formatted_sector": "MANUFACTURE",
+    "created_at": "2025-09-07T05:50:21.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stocks-v2/Sep2025/01K4HBKF1JET93ANAGG89MGDRM.jpg",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670304,
+      "symbol": "SYPNL",
+      "today_price": 1367,
+      "percent_change": -2.0071684587814,
+      "volume": 27629,
+      "high": 1412.9,
+      "low": 1325.3,
+      "open": 1325.3,
+      "close": 1367,
+      "turn_over": 38193242.8,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 27629,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": null,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072591,
+      "symbol": "SYPNL",
+      "sector_name": "MANUFACTURE",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": 14.734673327456,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 1,
+      "roa": 0.02346199155024,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 2,
+      "funda_summary": 0.25,
+      "ltp": 1367,
+      "roe": 0.028268070825736,
+      "pe_ratio": 443.91610831508,
+      "pb_ratio": 12.548651990537,
+      "peg_ratio": null,
+      "graham_number": 86.878193881197,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 2,
+      "percent_change_daily": -2.0071684587814
+    },
+    "general_info": {
+      "id": "SYPNL",
+      "symbol": "SYPNL",
+      "website": "https://synepal.com/",
+      "email": "synepal34@gmail.com",
+      "head_office_location": "Tinkune 32, Subidanagar",
+      "contact_no": "01-4111704",
+      "share_registrar": "Prabhu Capital Limited",
+      "promoter_holding": "0.6",
+      "public_holding": "0.3686",
+      "ceo": null,
+      "created_at": "2025-12-10T07:03:00.000000Z",
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p style=\"text-align: justify;\">SY Panel Nepal Ltd., a leading panel manufacturing company in Nepal and a subsidiary of SY CO. LTD. based in South Korea specializes in producing high-quality EPS and PUF sandwich panels, offering intelligent and innovative building solutions. The Company\u2019s panels are not only cost-effective but also robust and efficient, featuring exceptional insulation properties suitable for extremely hot or cold climates.</p><p style=\"text-align: justify;\">The core strengths of the Company lies in providing comprehensive solutions for earthquake-resistant structures, guiding from the initial design phase to the final construction, ensuring safety and reliability.</p><p style=\"text-align: justify;\">In addition to the exceptional sandwich panels, SY Panel Nepal offers a diverse range of supplementary materials essential for panel constructions in Nepal, including Korean Sandwich panels, UPVC Windows, Steel doors, and more.</p><p></p>",
+      "end_of_lock_period": "2028-11-15",
+      "listed_date": "2025-12-09",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": "2026-05-12",
+      "per_mega_watt_cost": null,
+      "normal_pay_back": null,
+      "discount_pay_back": null,
+      "installed_capacity": null,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9303
+    }
+  }
+}

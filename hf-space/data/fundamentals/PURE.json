@@ -1,0 +1,680 @@
+{
+  "symbol": "PURE",
+  "funda_table": {
+    "id": 1072580,
+    "symbol": "PURE",
+    "sector_name": "OTHERS",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": 11.674219217433,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": 0.0065862740149484,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 2,
+    "funda_summary": 0,
+    "ltp": 848,
+    "roe": 0.019144527987299,
+    "pe_ratio": 434.50036140227,
+    "pb_ratio": 8.3183043293574,
+    "peg_ratio": null,
+    "graham_number": 66.907474571183,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 2,
+    "percent_change_daily": -2.5287356321839
+  },
+  "pe_ratio": 434.50036140227,
+  "pb_ratio": 8.3183043293574,
+  "roe": 0.019144527987299,
+  "roa": 0.0065862740149484,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": 66.907474571183,
+  "eps": 1.95166696125,
+  "book_value": 101.94385375,
+  "shares_outstanding": 8000000,
+  "mfi_14": 27.421877402947,
+  "52_week_high": 1220,
+  "52_week_low": 715,
+  "stocksGenralInfo": {
+    "id": "PURE",
+    "symbol": "PURE",
+    "website": "https://pureenergynepal.com/",
+    "email": "info@pureenergynepal.com",
+    "head_office_location": "Golyan Tower, Baneshwor, KMC \u2013 10, Kathmandu, Nepal.",
+    "contact_no": "+977 1-5912812 /13 /14",
+    "share_registrar": "Nabil Investment Banking Limited",
+    "promoter_holding": "0.8",
+    "public_holding": "0.2",
+    "ceo": null,
+    "created_at": "2025-07-20T06:04:00.000000Z",
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Pure Energy Ltd. operates a 20 MW solar PV power facility in Raniyapur, Khajura Rural Municipality, Banke. The facility consists of two projects: Pure Energy I and Pure Energy II, each generating 10 MW of solar PV energy, totaling a capacity of 20 MW.</p>\r\n<p class=\"MsoNormal\" style=\"text-align: justify;\">Pure Energy II achieved operational status and commenced commissioning in May 2023, while Pure Energy I started operations in December 2023.</p>\r\n<p class=\"MsoNormal\" style=\"text-align: justify;\">With the commissioning of Pure Energy I and Pure Energy II, Pure Energy Ltd. has become the largest independent solar power producer operated by a private enterprise. This accomplishment underscores the company&rsquo;s commitment to sustainable energy solutions and marks a significant milestone in its ongoing efforts to promote a greener future.</p>",
+    "end_of_lock_period": "2028-04-24",
+    "listed_date": "2025-05-26",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": 121265000,
+    "normal_pay_back": 8.58,
+    "discount_pay_back": 13.58,
+    "installed_capacity": 20,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9258
+  },
+  "promoter_holding": "0.8",
+  "public_holding": "0.2",
+  "listed_date": "2025-05-26",
+  "company_class": "G",
+  "sector_name": "OTHERS",
+  "sector_pe_avg": 314.60937396462845,
+  "sector_pb_avg": 9.140421281084405,
+  "latest_eps": 1.9521541666667,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.019144527987299,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 236161078.3,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 15613335.69,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 177165100,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 11712930,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 815550830,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 1.95166696125,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.099621349609853,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.066113077575662,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.0065862740149484,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 9228920,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.022701504410179,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.0080543142137741,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.079433014296001,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.1013975647929,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 2.30723,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 813066820,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 116184940,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 18457840,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 232369880,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.044315941897688,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.015511823778504,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.13737266248199,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.11291783603988,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 4.50274,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 812843380,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 9005480,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 65555110,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 36021920,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 262220440,
+      "financial_date": "2025-11-11"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 274448500,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 31979040,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 274448500,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 31979040,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.039782946288051,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 803837900,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 3.99738,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.11828093493037,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.11652109594332,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.013782224167288,
+      "financial_date": "2025-08-15"
+    }
+  ],
+  "roe_ttm": 0.019144527987299,
+  "revenuettm_yoy_growth": 0,
+  "revenue_ttm": 236161078.3,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "net_profit_ttm": 15613335.69,
+  "revenuetillqtr_yoy_growth": 0,
+  "revenue_till_qtr": 177165100,
+  "netprofitqtrly_yoy_growth": 0,
+  "net_profit_till_qtr": 11712930,
+  "bvps_yoy_growth": 0,
+  "bvps": 815550830,
+  "eps_yoy_growth": 0,
+  "eps_ttm": 1.95166696125,
+  "asset_turnover_ttm": 0.099621349609853,
+  "net_margin_ttm": 0.066113077575662,
+  "roa_ttm": 0.0065862740149484,
+  "financial_date": "2026-05-08",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": 423.49484013297,
+      "pb_ratio": 9.6139699809666,
+      "ps": 31.931153184165,
+      "date": "2026-05-08"
+    },
+    {
+      "pe_ratio": 226.28444014089,
+      "pb_ratio": 10.028008101635,
+      "ps": 31.330079316656,
+      "date": "2026-02-10"
+    },
+    {
+      "pe_ratio": 178.5579447181,
+      "pb_ratio": 7.9129635034981,
+      "ps": 24.527150701647,
+      "date": "2025-11-11"
+    },
+    {
+      "pe_ratio": null,
+      "pb_ratio": null,
+      "ps": null,
+      "date": "2025-08-15"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "66",
+        "quantity": 78772
+      },
+      {
+        "broker": "7",
+        "quantity": 24574
+      },
+      {
+        "broker": "77",
+        "quantity": 18260
+      }
+    ],
+    "mutual_fund_hold": 50713
+  },
+  "stock_info": {
+    "symbol": "PURE",
+    "type": "stock",
+    "full_name": "Pure Energy Ltd",
+    "sector": "Others",
+    "formatted_sector": "OTHERS",
+    "created_at": "2025-02-21T08:04:00.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/February2025/oD8ZVE7odmJA0lKkDm08.gif",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670451,
+      "symbol": "PURE",
+      "today_price": 848,
+      "percent_change": -2.5287356321839,
+      "volume": 4735,
+      "high": 860,
+      "low": 840,
+      "open": 845,
+      "close": 848,
+      "turn_over": 4008419.8,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 4735,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072580,
+      "symbol": "PURE",
+      "sector_name": "OTHERS",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": 11.674219217433,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": 0.0065862740149484,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 2,
+      "funda_summary": 0,
+      "ltp": 848,
+      "roe": 0.019144527987299,
+      "pe_ratio": 434.50036140227,
+      "pb_ratio": 8.3183043293574,
+      "peg_ratio": null,
+      "graham_number": 66.907474571183,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 2,
+      "percent_change_daily": -2.5287356321839
+    },
+    "general_info": {
+      "id": "PURE",
+      "symbol": "PURE",
+      "website": "https://pureenergynepal.com/",
+      "email": "info@pureenergynepal.com",
+      "head_office_location": "Golyan Tower, Baneshwor, KMC \u2013 10, Kathmandu, Nepal.",
+      "contact_no": "+977 1-5912812 /13 /14",
+      "share_registrar": "Nabil Investment Banking Limited",
+      "promoter_holding": "0.8",
+      "public_holding": "0.2",
+      "ceo": null,
+      "created_at": "2025-07-20T06:04:00.000000Z",
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Pure Energy Ltd. operates a 20 MW solar PV power facility in Raniyapur, Khajura Rural Municipality, Banke. The facility consists of two projects: Pure Energy I and Pure Energy II, each generating 10 MW of solar PV energy, totaling a capacity of 20 MW.</p>\r\n<p class=\"MsoNormal\" style=\"text-align: justify;\">Pure Energy II achieved operational status and commenced commissioning in May 2023, while Pure Energy I started operations in December 2023.</p>\r\n<p class=\"MsoNormal\" style=\"text-align: justify;\">With the commissioning of Pure Energy I and Pure Energy II, Pure Energy Ltd. has become the largest independent solar power producer operated by a private enterprise. This accomplishment underscores the company&rsquo;s commitment to sustainable energy solutions and marks a significant milestone in its ongoing efforts to promote a greener future.</p>",
+      "end_of_lock_period": "2028-04-24",
+      "listed_date": "2025-05-26",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": 121265000,
+      "normal_pay_back": 8.58,
+      "discount_pay_back": 13.58,
+      "installed_capacity": 20,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9258
+    }
+  }
+}

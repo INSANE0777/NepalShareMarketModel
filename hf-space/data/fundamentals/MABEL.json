@@ -1,0 +1,562 @@
+{
+  "symbol": "MABEL",
+  "funda_table": {
+    "id": 1072583,
+    "symbol": "MABEL",
+    "sector_name": "HYDROPOWER",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": null,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": -0.0090883874418047,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 0,
+    "funda_summary": 0.125,
+    "ltp": 670,
+    "roe": 0,
+    "pe_ratio": -229.56990058423,
+    "pb_ratio": 6.6208814414832,
+    "peg_ratio": null,
+    "graham_number": null,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 1,
+    "percent_change_daily": -2.046783625731
+  },
+  "pe_ratio": -229.56990058423,
+  "pb_ratio": 6.6208814414832,
+  "roe": 0,
+  "roa": -0.0090883874418047,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": null,
+  "eps": -2.9185010678444,
+  "book_value": 101.19498527826,
+  "shares_outstanding": 3858240,
+  "mfi_14": 54.16713538666,
+  "52_week_high": 884.8,
+  "52_week_low": 349.4,
+  "stocksGenralInfo": {
+    "id": "MABEL",
+    "symbol": "MABEL",
+    "website": "http://mabilung.com/",
+    "email": null,
+    "head_office_location": "Ward No. 10, kupandol, Lalitpur",
+    "contact_no": "9841509412 / 015429176",
+    "share_registrar": "LS Capital Limited",
+    "promoter_holding": "0.51",
+    "public_holding": "0.38220",
+    "ceo": null,
+    "created_at": "2025-11-04T09:25:00.000000Z",
+    "updated_at": "2026-06-18T17:46:09.000000Z",
+    "stock_profile": "<p style=\"text-align: justify;\">Upper Piluwa Khola-3 Hydroelectric Project is located along the Piluwa Khola between confluence area with Sikhuwa Khola and confluence area with Lakhuwa Khola in Madi Municipality, Sankhuwasabha District. The Project, optimized at an installed capacity of 4.95 MW, is a run-of-the-river type project with gross head of 128 m and design discharge of 5.02 m3/s. Net annual marketable energy to be generated from the Project is 28.41 GWh, out of which 4.90 GWh is dry season energy (Poush to Baiskah).</p><p style=\"text-align: justify;\">The riparian release for environmental requirement is considered as 0.096 m3/s for Piluwa Khola and 0.021 m3/s for Sikhuwa Khola which corresponds to 10% of the driest month\u2019s flow of the river.</p>",
+    "end_of_lock_period": "2028-08-24",
+    "listed_date": "2025-11-03",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": 22.95,
+    "normal_pay_back": 9.43,
+    "discount_pay_back": 17.09,
+    "installed_capacity": 4.95,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9287
+  },
+  "promoter_holding": "0.51",
+  "public_holding": "0.38220",
+  "listed_date": "2025-11-03",
+  "company_class": "G",
+  "sector_name": "HYDROPOWER",
+  "sector_pe_avg": -99.85166852606334,
+  "sector_pb_avg": 7.044172074596662,
+  "latest_eps": -2.9192301844019,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 77358988.75,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -11260277.56,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 58033750,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -8447320,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 390434540,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -2.9185010678444,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.062437933534048,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.14555874814224,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.0090883874418047,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 9008260,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.0071662559592942,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.11030636807418,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.064966838129189,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 2.334810690885,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 398608570,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 4504130,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 40832910,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.022599263232098,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 81665820,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-11"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 6960,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -6572760,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 1740,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -1643190,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 397576370,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -1.7035643194825,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 5.4076351519531e-06,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -944.36206896552,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.0051067655203091,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    }
+  ],
+  "revenuettm_yoy_growth": 0,
+  "revenue_ttm": 77358988.75,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "net_profit_ttm": -11260277.56,
+  "revenuetillqtr_yoy_growth": 0,
+  "revenue_till_qtr": 58033750,
+  "netprofitqtrly_yoy_growth": 0,
+  "net_profit_till_qtr": -8447320,
+  "bvps_yoy_growth": 0,
+  "bvps": 390434540,
+  "eps_yoy_growth": 0,
+  "eps_ttm": -2.9185010678444,
+  "asset_turnover_ttm": 0.062437933534048,
+  "net_margin_ttm": -0.14555874814224,
+  "roa_ttm": -0.0090883874418047,
+  "roe_ttm": 0,
+  "financial_date": "2026-05-13",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": 280.10836276928,
+      "pb_ratio": 6.330242623735,
+      "ps": 31.08644307983,
+      "date": "2026-05-13"
+    },
+    {
+      "pe_ratio": -445.5364504409,
+      "pb_ratio": 7.3656393613131,
+      "ps": null,
+      "date": "2026-02-11"
+    },
+    {
+      "pe_ratio": null,
+      "pb_ratio": null,
+      "ps": null,
+      "date": "2025-11-16"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "41",
+        "quantity": 26914
+      },
+      {
+        "broker": "74",
+        "quantity": 25726
+      },
+      {
+        "broker": "44",
+        "quantity": 17467
+      }
+    ],
+    "mutual_fund_hold": 26263
+  },
+  "stock_info": {
+    "symbol": "MABEL",
+    "type": "stock",
+    "full_name": "Mabilung Energy Ltd",
+    "sector": "Hydro Power",
+    "formatted_sector": "HYDROPOWER",
+    "created_at": "2025-07-06T05:40:23.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/July2025/P4Dce0Mcyrgdqm5PqMbK.png",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670506,
+      "symbol": "MABEL",
+      "today_price": 670,
+      "percent_change": -2.046783625731,
+      "volume": 4876,
+      "high": 684,
+      "low": 667.1,
+      "open": 669.4,
+      "close": 670,
+      "turn_over": 3284923.2,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 4876,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072583,
+      "symbol": "MABEL",
+      "sector_name": "HYDROPOWER",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": null,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": -0.0090883874418047,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 0,
+      "funda_summary": 0.125,
+      "ltp": 670,
+      "roe": 0,
+      "pe_ratio": -229.56990058423,
+      "pb_ratio": 6.6208814414832,
+      "peg_ratio": null,
+      "graham_number": null,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 1,
+      "percent_change_daily": -2.046783625731
+    },
+    "general_info": {
+      "id": "MABEL",
+      "symbol": "MABEL",
+      "website": "http://mabilung.com/",
+      "email": null,
+      "head_office_location": "Ward No. 10, kupandol, Lalitpur",
+      "contact_no": "9841509412 / 015429176",
+      "share_registrar": "LS Capital Limited",
+      "promoter_holding": "0.51",
+      "public_holding": "0.38220",
+      "ceo": null,
+      "created_at": "2025-11-04T09:25:00.000000Z",
+      "updated_at": "2026-06-18T17:46:09.000000Z",
+      "stock_profile": "<p style=\"text-align: justify;\">Upper Piluwa Khola-3 Hydroelectric Project is located along the Piluwa Khola between confluence area with Sikhuwa Khola and confluence area with Lakhuwa Khola in Madi Municipality, Sankhuwasabha District. The Project, optimized at an installed capacity of 4.95 MW, is a run-of-the-river type project with gross head of 128 m and design discharge of 5.02 m3/s. Net annual marketable energy to be generated from the Project is 28.41 GWh, out of which 4.90 GWh is dry season energy (Poush to Baiskah).</p><p style=\"text-align: justify;\">The riparian release for environmental requirement is considered as 0.096 m3/s for Piluwa Khola and 0.021 m3/s for Sikhuwa Khola which corresponds to 10% of the driest month\u2019s flow of the river.</p>",
+      "end_of_lock_period": "2028-08-24",
+      "listed_date": "2025-11-03",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": 22.95,
+      "normal_pay_back": 9.43,
+      "discount_pay_back": 17.09,
+      "installed_capacity": 4.95,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9287
+    }
+  }
+}

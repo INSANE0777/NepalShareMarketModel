@@ -1,0 +1,1175 @@
+{
+  "symbol": "NICLBSL",
+  "funda_table": {
+    "id": 1072506,
+    "symbol": "NICLBSL",
+    "sector_name": "MICROFINANCE",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": null,
+    "pb_vs_sector": 1,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": -0.015376255515408,
+    "yoy_vs_sector": 1,
+    "qoq_vs_sector": 1,
+    "roe_vs_sector": 0,
+    "funda_summary": 0.5,
+    "ltp": 553.1,
+    "roe": 0,
+    "pe_ratio": -28.045198837619,
+    "pb_ratio": 4.3431945445623,
+    "peg_ratio": null,
+    "graham_number": null,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 1,
+    "percent_change_daily": -1.2321428571429
+  },
+  "pe_ratio": -28.045198837619,
+  "pb_ratio": 4.3431945445623,
+  "roe": 0,
+  "roa": -0.015376255515408,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": null,
+  "eps": -19.72173573104,
+  "book_value": 127.34865876374,
+  "shares_outstanding": 17394400,
+  "mfi_14": 21.282793597889,
+  "52_week_high": 754.36,
+  "52_week_low": 537,
+  "stocksGenralInfo": {
+    "id": "NICLBSL",
+    "symbol": "NICLBSL",
+    "website": "http://www.nicasialaghubitta.com/",
+    "email": "info@nicasialaghubitta.com",
+    "head_office_location": "Banepa-7, Kavrepalanchok",
+    "contact_no": "011 660034",
+    "share_registrar": "NIC Asia Capital Limited",
+    "promoter_holding": "0.68",
+    "public_holding": "0.32",
+    "ceo": "Laxman Chalise",
+    "created_at": null,
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p style=\"text-align: justify;\">NIC ASIA Laghubitta Bittiya Sanstha Limited is incorporated as a public limited company registration no. 171621/074/075 on 2074.4.10 BS at Company Registrar Office of Government of Nepal under Company Act 2063.The company is one of the &ldquo;D&rdquo; Class Financial Institutions&nbsp; licensed no NRB &ldquo;Gha&rdquo; 61/074/75 on 2074.8.5 by Nepal Rastra Bank (NRB) under the Bank and Financial Institution Act, 2063.The Bittiya Sanstha has commenced its financial transaction from 2074.9.5 BS. Registered office of the bittiya Sanstha's was at Bheri Malika-4 municipality,Jajarkot District. After the Merger with Swadeshi Laghubitta Bittiya Sanstha Limited the head office of the company is located at Itahari Sub-Metropolitan City, ward no. 9, Sunsari District, Nepal and its service area covered to nationwide. It provides Loan, Saving, Insurance and Remittance services to the members.</p>",
+    "end_of_lock_period": null,
+    "listed_date": "2020-07-08",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": null,
+    "normal_pay_back": null,
+    "discount_pay_back": null,
+    "installed_capacity": null,
+    "operation_date": null,
+    "company_class": "A",
+    "security_id": 2887
+  },
+  "promoter_holding": "0.68",
+  "public_holding": "0.32",
+  "listed_date": "2020-07-08",
+  "company_class": "A",
+  "sector_name": "MICROFINANCE",
+  "sector_pe_avg": 46.18714559830379,
+  "sector_pb_avg": 4.862465521481267,
+  "latest_eps": 8.1954347759432,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.015376255515408,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.15547540758424,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.098898312950728,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -19.72173573104,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 2215153510,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.1351173139088,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 106916000,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 81.338082402772,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 1658454330,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.23582200212567,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -343047760,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 2206443870,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.10931680997638,
+      "financial_date": "2026-04-16"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 18814560,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.015490845476327,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 2073197020,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -434064730,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.20216090750268,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 1089543760,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 3.4647427759176,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.17053262355708,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 2127407650,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -24.95428011314,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.095240484570769,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.20936974431885,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.019940475903385,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-01-30"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 2073943320,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.020451803037614,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.21198428412209,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.096477921098316,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -25.274995975716,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 2118184080,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.048075065215525,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -0.26869301357009,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 9090660,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 131.15089402529,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 651880610,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.39317038119293,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": -439643390,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-07"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": -0.17991065808008,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": -0.02138509385578,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": -0.23739225071909,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.090083369575048,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": -25.79366117831,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 2108902580,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": -0.27914527550806,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": -448665260,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 1889974330,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": -0.17991065808008,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": -448665260,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 1889974330,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.04624389570351,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.0061815849906987,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.063934849687243,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.09668568896209,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 7.3108098008554,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.84826275830585,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 2561218470,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": -0.085806088612471,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 1298500,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.034241065383788,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 1341984790,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": -0.19038976815782,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 127167150,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 0.84826275830585,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": 1989011480,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 3,
+      "value": -0.17031982597056,
+      "financial_date": "2025-05-09"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 0.046538576307367,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": -0.18146032509027,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 0.0064185538654041,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 0.061843737183127,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 0.10378664288023,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 7.48698719128,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": -0.14231078817498,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 2564787610,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": -0.085115157280533,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 4214030,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 2.8082943228442,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 906321070,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": -0.17987326563019,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 130231650,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": -0.14231078817498,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 2,
+      "value": 2105817920,
+      "financial_date": "2025-02-01"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 0.0041264940447166,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 0.028314218637284,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": -0.39012019108744,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 2178683680,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": -0.70491945315808,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 82350300,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": -0.21203598529994,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 467911620,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": -0.99846596933946,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 68790,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": -0.070227166878529,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 2896436270,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": -0.70491945315808,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 4.734299544681,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 0.10917173623947,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 1,
+      "value": 0.037798190143876,
+      "financial_date": "2024-11-15"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 2304595650,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": -0.24297716861673,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 0.042793695354627,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 0.0064959265561563,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 0.055161155927722,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 0.11776269816876,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 7.3083383157798,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": -0.57629518460503,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 2925558380,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": -0.087861179226389,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 127124160,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": -0.57629518460503,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 2304595650,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": -0.24297716861673,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": 127124160,
+      "financial_date": "2024-08-09"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "080-081",
+      "quarter": 4,
+      "value": -0.57629518460503,
+      "financial_date": "2024-08-09"
+    }
+  ],
+  "roe_ttm": 0,
+  "roa_ttm": -0.015376255515408,
+  "net_margin_ttm": -0.15547540758424,
+  "asset_turnover_ttm": 0.098898312950728,
+  "eps_ttm": -19.72173573104,
+  "eps_yoy_growth": 0,
+  "bvps": 2215153510,
+  "bvps_yoy_growth": -0.1351173139088,
+  "net_profit_till_qtr": 106916000,
+  "netprofitqtrly_yoy_growth": 81.338082402772,
+  "revenue_till_qtr": 1658454330,
+  "revenuetillqtr_yoy_growth": 0.23582200212567,
+  "net_profit_ttm": -343047760,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "revenue_ttm": 2206443870,
+  "revenuettm_yoy_growth": 0.10931680997638,
+  "financial_date": "2026-04-16",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": -30.271169238942,
+      "pb_ratio": 4.6879174527277,
+      "ps": 5.1094890510949,
+      "date": "2026-04-16"
+    },
+    {
+      "pe_ratio": -22.641406501744,
+      "pb_ratio": 4.619629904969,
+      "ps": 4.7403305646447,
+      "date": "2026-01-30"
+    },
+    {
+      "pe_ratio": -21.760636501325,
+      "pb_ratio": 4.5165668509791,
+      "ps": 4.6129329866644,
+      "date": "2025-11-07"
+    },
+    {
+      "pe_ratio": 87.819272760301,
+      "pb_ratio": 4.3603178576173,
+      "ps": 5.6146042850896,
+      "date": "2025-08-15"
+    },
+    {
+      "pe_ratio": 84.246481139194,
+      "pb_ratio": 4.1829250528559,
+      "ps": 5.3861827721906,
+      "date": "2025-05-09"
+    },
+    {
+      "pe_ratio": 93.295204353165,
+      "pb_ratio": 4.7372298402517,
+      "ps": 5.7698661820585,
+      "date": "2025-02-01"
+    },
+    {
+      "pe_ratio": 103.63504907328,
+      "pb_ratio": 4.5032492429702,
+      "ps": 5.7166578609706,
+      "date": "2024-11-15"
+    },
+    {
+      "pe_ratio": 117.67380803146,
+      "pb_ratio": 5.1132748203781,
+      "ps": 6.4910559287493,
+      "date": "2024-08-09"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "48",
+        "quantity": 17981
+      },
+      {
+        "broker": "66",
+        "quantity": 17663
+      },
+      {
+        "broker": "45",
+        "quantity": 16231
+      }
+    ],
+    "mutual_fund_hold": 90397
+  },
+  "stock_info": {
+    "symbol": "NICLBSL",
+    "type": "stock",
+    "full_name": "NIC ASIA Laghubitta Bittiya Sanstha Limited",
+    "sector": "Microfinance",
+    "formatted_sector": "MICROFINANCE",
+    "created_at": "2024-09-13T09:42:44.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/alpha-stocks/66e409141aa801726220564.png",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670494,
+      "symbol": "NICLBSL",
+      "today_price": 553.1,
+      "percent_change": -1.2321428571429,
+      "volume": 4535,
+      "high": 565,
+      "low": 552,
+      "open": 560.1,
+      "close": 553.1,
+      "turn_over": 2532841.8,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 4535,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072506,
+      "symbol": "NICLBSL",
+      "sector_name": "MICROFINANCE",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": null,
+      "pb_vs_sector": 1,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": -0.015376255515408,
+      "yoy_vs_sector": 1,
+      "qoq_vs_sector": 1,
+      "roe_vs_sector": 0,
+      "funda_summary": 0.5,
+      "ltp": 553.1,
+      "roe": 0,
+      "pe_ratio": -28.045198837619,
+      "pb_ratio": 4.3431945445623,
+      "peg_ratio": null,
+      "graham_number": null,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 1,
+      "percent_change_daily": -1.2321428571429
+    },
+    "general_info": {
+      "id": "NICLBSL",
+      "symbol": "NICLBSL",
+      "website": "http://www.nicasialaghubitta.com/",
+      "email": "info@nicasialaghubitta.com",
+      "head_office_location": "Banepa-7, Kavrepalanchok",
+      "contact_no": "011 660034",
+      "share_registrar": "NIC Asia Capital Limited",
+      "promoter_holding": "0.68",
+      "public_holding": "0.32",
+      "ceo": "Laxman Chalise",
+      "created_at": null,
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p style=\"text-align: justify;\">NIC ASIA Laghubitta Bittiya Sanstha Limited is incorporated as a public limited company registration no. 171621/074/075 on 2074.4.10 BS at Company Registrar Office of Government of Nepal under Company Act 2063.The company is one of the &ldquo;D&rdquo; Class Financial Institutions&nbsp; licensed no NRB &ldquo;Gha&rdquo; 61/074/75 on 2074.8.5 by Nepal Rastra Bank (NRB) under the Bank and Financial Institution Act, 2063.The Bittiya Sanstha has commenced its financial transaction from 2074.9.5 BS. Registered office of the bittiya Sanstha's was at Bheri Malika-4 municipality,Jajarkot District. After the Merger with Swadeshi Laghubitta Bittiya Sanstha Limited the head office of the company is located at Itahari Sub-Metropolitan City, ward no. 9, Sunsari District, Nepal and its service area covered to nationwide. It provides Loan, Saving, Insurance and Remittance services to the members.</p>",
+      "end_of_lock_period": null,
+      "listed_date": "2020-07-08",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": null,
+      "normal_pay_back": null,
+      "discount_pay_back": null,
+      "installed_capacity": null,
+      "operation_date": null,
+      "company_class": "A",
+      "security_id": 2887
+    }
+  },
+  "dividends": [
+    {
+      "fiscal_year": "2079/2080",
+      "bonus_share": "",
+      "cash_dividend": 15.0,
+      "total_dividend": 15.0,
+      "book_closure_date": "2023-12-11 [Closed]"
+    },
+    {
+      "fiscal_year": "2078/2079",
+      "bonus_share": 0.0,
+      "cash_dividend": 14.75,
+      "total_dividend": 14.75,
+      "book_closure_date": "2023-04-14 [Closed]"
+    },
+    {
+      "fiscal_year": "2077/2078",
+      "bonus_share": 0.0,
+      "cash_dividend": 5.41,
+      "total_dividend": 5.41,
+      "book_closure_date": "2021-11-09 [Closed]"
+    }
+  ]
+}
