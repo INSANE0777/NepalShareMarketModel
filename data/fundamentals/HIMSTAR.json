@@ -1,0 +1,562 @@
+{
+  "symbol": "HIMSTAR",
+  "funda_table": {
+    "id": 1072545,
+    "symbol": "HIMSTAR",
+    "sector_name": "HYDROPOWER",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": null,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": -0.072729842618953,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 0,
+    "funda_summary": 0.125,
+    "ltp": 750,
+    "roe": 0,
+    "pe_ratio": -29.81500617732,
+    "pb_ratio": 9.4955066990757,
+    "peg_ratio": null,
+    "graham_number": null,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 1,
+    "percent_change_daily": -3.2258064516129
+  },
+  "pe_ratio": -29.81500617732,
+  "pb_ratio": 9.4955066990757,
+  "roe": 0,
+  "roa": -0.072729842618953,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": null,
+  "eps": -25.155118048257,
+  "book_value": 78.984726541555,
+  "shares_outstanding": 3730000,
+  "mfi_14": 37.968858575197,
+  "52_week_high": 1171,
+  "52_week_low": 267.5,
+  "stocksGenralInfo": {
+    "id": "HIMSTAR",
+    "symbol": "HIMSTAR",
+    "website": "https://www.urjahimstar.com.np/",
+    "email": "urjahimstar@gmail.com",
+    "head_office_location": "Kathmandu, Nepal",
+    "contact_no": "+977 9851105711 ,  014593733",
+    "share_registrar": "NIC Asia Capital Limited",
+    "promoter_holding": "0.70",
+    "public_holding": "0.3",
+    "ceo": null,
+    "created_at": "2025-09-02T05:18:00.000000Z",
+    "updated_at": "2026-06-18T17:46:09.000000Z",
+    "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Him Star Urja Company Limited was established on 2067-05-03, as a private limited company at the office of the Company Registrar. In a strategic move to broaden the scope and enhance operational capabilities, the company transitioned into a public limited company on 2074-08-26.</p>\r\n<p class=\"MsoNormal\" style=\"text-align: justify;\">HIMSTAR commitment to sustainable energy development is exemplified by our flagship project, the Buku Kapti Hydropower Project, which boasts an impressive capacity of 5 MW.</p>",
+    "end_of_lock_period": null,
+    "listed_date": "2025-08-28",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": 24.78,
+    "normal_pay_back": 7.14,
+    "discount_pay_back": 11.75,
+    "installed_capacity": 5,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9270
+  },
+  "promoter_holding": "0.70",
+  "public_holding": "0.3",
+  "listed_date": "2025-08-28",
+  "company_class": "G",
+  "sector_name": "HYDROPOWER",
+  "sector_pe_avg": 560.0076913858005,
+  "sector_pb_avg": 9.89057250674123,
+  "latest_eps": -25.161407327971,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 177572929,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -93828590.32,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 133213000,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -70389040,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 294613030,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -25.155118048257,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.1376430268803,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.52839467619527,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.072729842618953,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.016748192965129,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -19.274540691706,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.00086892825271506,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -5.8389973190349,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 355488950,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -10889730,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 564980,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -21779460,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 1129960,
+      "financial_date": "2026-02-10"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.0060233881825589,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 144246120,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 2210320,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 36061530,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 552580,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 366956260,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.59257908847185,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.1125843076216,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.015323254448716,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.0017251579926183,
+      "financial_date": "2025-11-14"
+    }
+  ],
+  "roe_ttm": 0,
+  "revenuettm_yoy_growth": 0,
+  "revenue_ttm": 177572929,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "net_profit_ttm": -93828590.32,
+  "revenuetillqtr_yoy_growth": 0,
+  "revenue_till_qtr": 133213000,
+  "netprofitqtrly_yoy_growth": 0,
+  "net_profit_till_qtr": -70389040,
+  "bvps_yoy_growth": 0,
+  "bvps": 294613030,
+  "eps_yoy_growth": 0,
+  "eps_ttm": -25.155118048257,
+  "asset_turnover_ttm": 0.1376430268803,
+  "net_margin_ttm": -0.52839467619527,
+  "roa_ttm": -0.072729842618953,
+  "financial_date": "2026-05-12",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": -149.16944680906,
+      "pb_ratio": 9.1390463754218,
+      "ps": 3066.6666666667,
+      "date": "2026-05-12"
+    },
+    {
+      "pe_ratio": 1662.2253791306,
+      "pb_ratio": 10.012228705405,
+      "ps": 24.773726402896,
+      "date": "2026-02-10"
+    },
+    {
+      "pe_ratio": 1019.4419812516,
+      "pb_ratio": 6.1404947826752,
+      "ps": 15.621929144039,
+      "date": "2025-11-14"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "62",
+        "quantity": 12767
+      },
+      {
+        "broker": "42",
+        "quantity": 12467
+      },
+      {
+        "broker": "32",
+        "quantity": 8136
+      }
+    ],
+    "mutual_fund_hold": 5182
+  },
+  "stock_info": {
+    "symbol": "HIMSTAR",
+    "type": "stock",
+    "full_name": "Him Star Urja Company Limited",
+    "sector": "Hydro Power",
+    "formatted_sector": "HYDROPOWER",
+    "created_at": "2025-06-12T15:45:00.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/June2025/4e1y3hW5wTfoyFr7LSzs.png",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670374,
+      "symbol": "HIMSTAR",
+      "today_price": 750,
+      "percent_change": -3.2258064516129,
+      "volume": 3483,
+      "high": 785,
+      "low": 750,
+      "open": 753.1,
+      "close": 750,
+      "turn_over": 2656110.5,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 3483,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072545,
+      "symbol": "HIMSTAR",
+      "sector_name": "HYDROPOWER",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": null,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": -0.072729842618953,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 0,
+      "funda_summary": 0.125,
+      "ltp": 750,
+      "roe": 0,
+      "pe_ratio": -29.81500617732,
+      "pb_ratio": 9.4955066990757,
+      "peg_ratio": null,
+      "graham_number": null,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 1,
+      "percent_change_daily": -3.2258064516129
+    },
+    "general_info": {
+      "id": "HIMSTAR",
+      "symbol": "HIMSTAR",
+      "website": "https://www.urjahimstar.com.np/",
+      "email": "urjahimstar@gmail.com",
+      "head_office_location": "Kathmandu, Nepal",
+      "contact_no": "+977 9851105711 ,  014593733",
+      "share_registrar": "NIC Asia Capital Limited",
+      "promoter_holding": "0.70",
+      "public_holding": "0.3",
+      "ceo": null,
+      "created_at": "2025-09-02T05:18:00.000000Z",
+      "updated_at": "2026-06-18T17:46:09.000000Z",
+      "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Him Star Urja Company Limited was established on 2067-05-03, as a private limited company at the office of the Company Registrar. In a strategic move to broaden the scope and enhance operational capabilities, the company transitioned into a public limited company on 2074-08-26.</p>\r\n<p class=\"MsoNormal\" style=\"text-align: justify;\">HIMSTAR commitment to sustainable energy development is exemplified by our flagship project, the Buku Kapti Hydropower Project, which boasts an impressive capacity of 5 MW.</p>",
+      "end_of_lock_period": null,
+      "listed_date": "2025-08-28",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": 24.78,
+      "normal_pay_back": 7.14,
+      "discount_pay_back": 11.75,
+      "installed_capacity": 5,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9270
+    }
+  }
+}

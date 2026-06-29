@@ -1,0 +1,562 @@
+{
+  "symbol": "SWASTIK",
+  "funda_table": {
+    "id": 1072588,
+    "symbol": "SWASTIK",
+    "sector_name": "MICROFINANCE",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": 6.9694311876381,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": 0.01626460850927,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 2,
+    "funda_summary": 0,
+    "ltp": 2201,
+    "roe": 0.13419718550925,
+    "pe_ratio": 103.19220210486,
+    "pb_ratio": 13.848103088973,
+    "peg_ratio": null,
+    "graham_number": 276.18031302085,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 2,
+    "percent_change_daily": -2.1995112197289
+  },
+  "pe_ratio": 103.19220210486,
+  "pb_ratio": 13.848103088973,
+  "roe": 0.13419718550925,
+  "roa": 0.01626460850927,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": 276.18031302085,
+  "eps": 21.329131030303,
+  "book_value": 158.93873593074,
+  "shares_outstanding": 577500,
+  "mfi_14": 24.485427176694,
+  "52_week_high": 3270.1,
+  "52_week_low": 407.4,
+  "stocksGenralInfo": {
+    "id": "SWASTIK",
+    "symbol": "SWASTIK",
+    "website": "https://swastiklbs.com.np/",
+    "email": "info@swastikmicrofinance.com",
+    "head_office_location": "Lahan-08, Siraha",
+    "contact_no": "9701002502/033563067",
+    "share_registrar": "Swastik Laghubitta Bittiya Sanstha Limited",
+    "promoter_holding": "0.6",
+    "public_holding": "0.4",
+    "ceo": "Dhirendra Lal Karn",
+    "created_at": "2025-11-11T08:48:55.000000Z",
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p>Swastik Microfinance Bittiya Sanstha Ltd. It is a financial institution established with its central office at Lahan-8, Sirah. It is a public company that has been operating financial services since 12th Chaitra 2075. The authorized capital of this financial institution is 57.75 million, issued capital is 3.465 million. The financial institution has set aside 40 percent of the issued capital for share ownership for the general public. The scope of this financial institution is Madhesh province and currently this financial institution has branches in Saptari, Siraha, Dhanusha and Mahottari districts of Madhesh province.</p>",
+    "end_of_lock_period": null,
+    "listed_date": "2025-11-10",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": null,
+    "normal_pay_back": null,
+    "discount_pay_back": null,
+    "installed_capacity": null,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9295
+  },
+  "promoter_holding": "0.6",
+  "public_holding": "0.4",
+  "listed_date": "2025-11-10",
+  "company_class": "G",
+  "sector_name": "MICROFINANCE",
+  "sector_pe_avg": 92.46566647275263,
+  "sector_pb_avg": 15.898156323049362,
+  "latest_eps": 21.334469264069,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.13419718550925,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.01626460850927,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.12673241499264,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.12833818806511,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 21.329131030303,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 91787120,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 9240490,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 72913390,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 12317573.17,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 97193548.87,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 16712300,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.022892493536534,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.16009468330809,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.1429934652638,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 28.939047619048,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 91000070,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 8356150,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 52195050,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.18365150708126,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 104390100,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.1842731597505,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.020179747673145,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.1271330071479,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.15872941359492,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 27.645852813853,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 86640290,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 3991370,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 31395230,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 15965480,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 125580920,
+      "financial_date": "2025-11-14"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-14"
+    }
+  ],
+  "roe_ttm": 0.13419718550925,
+  "roa_ttm": 0.01626460850927,
+  "net_margin_ttm": 0.12673241499264,
+  "asset_turnover_ttm": 0.12833818806511,
+  "eps_ttm": 21.329131030303,
+  "eps_yoy_growth": 0,
+  "bvps": 91787120,
+  "bvps_yoy_growth": 0,
+  "net_profit_till_qtr": 9240490,
+  "netprofitqtrly_yoy_growth": 0,
+  "revenue_till_qtr": 72913390,
+  "revenuetillqtr_yoy_growth": 0,
+  "net_profit_ttm": 12317573.17,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "revenue_ttm": 97193548.87,
+  "revenuettm_yoy_growth": 0,
+  "financial_date": "2026-05-12",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": 84.349700519975,
+      "pb_ratio": 15.490949622346,
+      "ps": 13.824961274618,
+      "date": "2026-05-12"
+    },
+    {
+      "pe_ratio": 103.81303913193,
+      "pb_ratio": 19.129956744142,
+      "ps": 13.174836751586,
+      "date": "2026-02-12"
+    },
+    {
+      "pe_ratio": null,
+      "pb_ratio": null,
+      "ps": null,
+      "date": "2025-11-14"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "22",
+        "quantity": 8299
+      },
+      {
+        "broker": "44",
+        "quantity": 3681
+      },
+      {
+        "broker": "56",
+        "quantity": 3561
+      }
+    ],
+    "mutual_fund_hold": 7220
+  },
+  "stock_info": {
+    "symbol": "SWASTIK",
+    "type": "stock",
+    "full_name": "Swastik Laghubitta Bittiya Sanstha Limited",
+    "sector": "Microfinance",
+    "formatted_sector": "MICROFINANCE",
+    "created_at": "2025-07-11T06:26:01.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stocks-v2/Jul2025/01JZW2K2VG10F172FNEKB3J2CS.jpg",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670568,
+      "symbol": "SWASTIK",
+      "today_price": 2201,
+      "percent_change": -2.1995112197289,
+      "volume": 253,
+      "high": 2210,
+      "low": 2200,
+      "open": 2200,
+      "close": 2201,
+      "turn_over": 558080.6,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 253,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072588,
+      "symbol": "SWASTIK",
+      "sector_name": "MICROFINANCE",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": 6.9694311876381,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": 0.01626460850927,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 2,
+      "funda_summary": 0,
+      "ltp": 2201,
+      "roe": 0.13419718550925,
+      "pe_ratio": 103.19220210486,
+      "pb_ratio": 13.848103088973,
+      "peg_ratio": null,
+      "graham_number": 276.18031302085,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 2,
+      "percent_change_daily": -2.1995112197289
+    },
+    "general_info": {
+      "id": "SWASTIK",
+      "symbol": "SWASTIK",
+      "website": "https://swastiklbs.com.np/",
+      "email": "info@swastikmicrofinance.com",
+      "head_office_location": "Lahan-08, Siraha",
+      "contact_no": "9701002502/033563067",
+      "share_registrar": "Swastik Laghubitta Bittiya Sanstha Limited",
+      "promoter_holding": "0.6",
+      "public_holding": "0.4",
+      "ceo": "Dhirendra Lal Karn",
+      "created_at": "2025-11-11T08:48:55.000000Z",
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p>Swastik Microfinance Bittiya Sanstha Ltd. It is a financial institution established with its central office at Lahan-8, Sirah. It is a public company that has been operating financial services since 12th Chaitra 2075. The authorized capital of this financial institution is 57.75 million, issued capital is 3.465 million. The financial institution has set aside 40 percent of the issued capital for share ownership for the general public. The scope of this financial institution is Madhesh province and currently this financial institution has branches in Saptari, Siraha, Dhanusha and Mahottari districts of Madhesh province.</p>",
+      "end_of_lock_period": null,
+      "listed_date": "2025-11-10",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": null,
+      "normal_pay_back": null,
+      "discount_pay_back": null,
+      "installed_capacity": null,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9295
+    }
+  }
+}

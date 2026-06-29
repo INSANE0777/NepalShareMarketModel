@@ -1,0 +1,680 @@
+{
+  "symbol": "TTL",
+  "funda_table": {
+    "id": 1072581,
+    "symbol": "TTL",
+    "sector_name": "OTHERS",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": 8.8257688677142,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 1,
+    "roa": 0.01470224030566,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 2,
+    "funda_summary": 0.25,
+    "ltp": 752,
+    "roe": 0.023109370317529,
+    "pe_ratio": 306.59406742203,
+    "pb_ratio": 7.0851958412132,
+    "peg_ratio": null,
+    "graham_number": 76.533450982238,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 2,
+    "percent_change_daily": -0.26525198938992
+  },
+  "pe_ratio": 306.59406742203,
+  "pb_ratio": 7.0851958412132,
+  "roe": 0.023109370317529,
+  "roa": 0.01470224030566,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": 76.533450982238,
+  "eps": 2.4527545699861,
+  "book_value": 106.13679802974,
+  "shares_outstanding": 8156097,
+  "mfi_14": 35.420520155441,
+  "52_week_high": 1148,
+  "52_week_low": 402.7,
+  "stocksGenralInfo": {
+    "id": "TTL",
+    "symbol": "TTL",
+    "website": "https://tradetower.com.np/",
+    "email": "info@tradetower.com.np",
+    "head_office_location": "Thapathali, Kathmandu",
+    "contact_no": "01-5111000",
+    "share_registrar": "LS Capital Limited",
+    "promoter_holding": "0.5130",
+    "public_holding": "0.4870",
+    "ceo": null,
+    "created_at": "2025-07-20T06:08:00.000000Z",
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Trade Tower Group is a group of businesses, projects and portfolios which was formed in 2006 alongside the establishment of its parent company, Trade Tower Limited, formerly the Kanchanjunga Housing Limited. Trade Tower Thapathali is the group&rsquo;s first project, which is the largest single commercial building in Nepal constructed on the land acquired from Nepal Food Corporation under a 32-year lease agreement. Janata Residency Bhaisepati is the group&rsquo;s second project under which 190 apartments were constructed and all sold as of now. Hotel Crystal Pashupati marks Trade Tower Group&rsquo;s first direct entry into the tourism and hospitality sector. The hotel is built and operated by the group itself.</p>",
+    "end_of_lock_period": null,
+    "listed_date": "2025-07-15",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": null,
+    "normal_pay_back": 6.93,
+    "discount_pay_back": 7.83,
+    "installed_capacity": null,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9262
+  },
+  "promoter_holding": "0.5130",
+  "public_holding": "0.4870",
+  "listed_date": "2025-07-15",
+  "company_class": "G",
+  "sector_name": "OTHERS",
+  "sector_pe_avg": 12335.07227357096,
+  "sector_pb_avg": 7.820722423758915,
+  "latest_eps": 2.4533672024744,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.023109370317529,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.22167695904414,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 151545100,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 151.8141791307,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 20004904.19,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.22167695904414,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 151545100,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 113.63929417157,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 15007430,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.0019921965030756,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 865662020,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 151.8141791307,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 2.4527545699861,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.11137531358231,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.13200627529363,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.01470224030566,
+      "financial_date": "2026-05-11"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.021263883672858,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.013367533559546,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.094398279510731,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.14160780926125,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 2.2415868766642,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 859795900,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 9141300,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 96837570,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 18282600,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 193675140,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.0081767911600942,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.0052311699600465,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.037600777492637,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.1391239838344,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.86466357621789,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 862475250,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 1763070,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 46889190,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 7052280,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 187556760,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.0001515265720497,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 130910,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 130910,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 863940880,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0.016050569285775,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 0,
+      "financial_date": "2025-08-15"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "081-082",
+      "quarter": 4,
+      "value": 9.6556059761614e-05,
+      "financial_date": "2025-08-15"
+    }
+  ],
+  "roe_ttm": 0.023109370317529,
+  "revenuettm_yoy_growth": -0.22167695904414,
+  "revenue_ttm": 151545100,
+  "netprofitttmqtrl_yoy_growth": 151.8141791307,
+  "net_profit_ttm": 20004904.19,
+  "revenuetillqtr_yoy_growth": -0.22167695904414,
+  "revenue_till_qtr": 151545100,
+  "netprofitqtrly_yoy_growth": 113.63929417157,
+  "net_profit_till_qtr": 15007430,
+  "bvps_yoy_growth": 0.0019921965030756,
+  "bvps": 865662020,
+  "eps_yoy_growth": 151.8141791307,
+  "eps_ttm": 2.4527545699861,
+  "asset_turnover_ttm": 0.11137531358231,
+  "net_margin_ttm": 0.13200627529363,
+  "roa_ttm": 0.01470224030566,
+  "financial_date": "2026-05-11",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": 372.05785271241,
+      "pb_ratio": 7.91139489965,
+      "ps": 34.522105263158,
+      "date": "2026-05-11"
+    },
+    {
+      "pe_ratio": 1039.7107322738,
+      "pb_ratio": 8.501497524712,
+      "ps": 39.086956521739,
+      "date": "2026-02-12"
+    },
+    {
+      "pe_ratio": 44048.281865403,
+      "pb_ratio": 6.6744851557434,
+      "ps": null,
+      "date": "2025-11-16"
+    },
+    {
+      "pe_ratio": null,
+      "pb_ratio": null,
+      "ps": null,
+      "date": "2025-08-15"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "45",
+        "quantity": 37706
+      },
+      {
+        "broker": "74",
+        "quantity": 35879
+      },
+      {
+        "broker": "42",
+        "quantity": 31006
+      }
+    ],
+    "mutual_fund_hold": 18320
+  },
+  "stock_info": {
+    "symbol": "TTL",
+    "type": "stock",
+    "full_name": "Trade Tower Limited",
+    "sector": "Others",
+    "formatted_sector": "OTHERS",
+    "created_at": "2025-04-21T06:21:00.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/April2025/eFAY7x8XSUJo1u6cqznU.png",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670429,
+      "symbol": "TTL",
+      "today_price": 752,
+      "percent_change": -0.26525198938992,
+      "volume": 7567,
+      "high": 760,
+      "low": 750,
+      "open": 754,
+      "close": 752,
+      "turn_over": 5695915.1,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 7567,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072581,
+      "symbol": "TTL",
+      "sector_name": "OTHERS",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": 8.8257688677142,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 1,
+      "roa": 0.01470224030566,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 2,
+      "funda_summary": 0.25,
+      "ltp": 752,
+      "roe": 0.023109370317529,
+      "pe_ratio": 306.59406742203,
+      "pb_ratio": 7.0851958412132,
+      "peg_ratio": null,
+      "graham_number": 76.533450982238,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 2,
+      "percent_change_daily": -0.26525198938992
+    },
+    "general_info": {
+      "id": "TTL",
+      "symbol": "TTL",
+      "website": "https://tradetower.com.np/",
+      "email": "info@tradetower.com.np",
+      "head_office_location": "Thapathali, Kathmandu",
+      "contact_no": "01-5111000",
+      "share_registrar": "LS Capital Limited",
+      "promoter_holding": "0.5130",
+      "public_holding": "0.4870",
+      "ceo": null,
+      "created_at": "2025-07-20T06:08:00.000000Z",
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p class=\"MsoNormal\" style=\"text-align: justify;\">Trade Tower Group is a group of businesses, projects and portfolios which was formed in 2006 alongside the establishment of its parent company, Trade Tower Limited, formerly the Kanchanjunga Housing Limited. Trade Tower Thapathali is the group&rsquo;s first project, which is the largest single commercial building in Nepal constructed on the land acquired from Nepal Food Corporation under a 32-year lease agreement. Janata Residency Bhaisepati is the group&rsquo;s second project under which 190 apartments were constructed and all sold as of now. Hotel Crystal Pashupati marks Trade Tower Group&rsquo;s first direct entry into the tourism and hospitality sector. The hotel is built and operated by the group itself.</p>",
+      "end_of_lock_period": null,
+      "listed_date": "2025-07-15",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": null,
+      "normal_pay_back": 6.93,
+      "discount_pay_back": 7.83,
+      "installed_capacity": null,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9262
+    }
+  }
+}

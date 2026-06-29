@@ -1,0 +1,444 @@
+{
+  "symbol": "BANDIPUR",
+  "funda_table": {
+    "id": 1072587,
+    "symbol": "BANDIPUR",
+    "sector_name": "HOTELS",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": null,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": -0.0055782189001397,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 0,
+    "funda_summary": 0.125,
+    "ltp": 770,
+    "roe": 0,
+    "pe_ratio": -1005.2235147607,
+    "pb_ratio": 8.3789395824624,
+    "peg_ratio": null,
+    "graham_number": null,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 1,
+    "percent_change_daily": 0.64043915827996
+  },
+  "pe_ratio": -1005.2235147607,
+  "pb_ratio": 8.3789395824624,
+  "roe": 0,
+  "roa": -0.0055782189001397,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": null,
+  "eps": -0.76599879399293,
+  "book_value": 91.897070318021,
+  "shares_outstanding": 28300000,
+  "mfi_14": 39.342892829906,
+  "52_week_high": 1165,
+  "52_week_low": 313.5,
+  "stocksGenralInfo": {
+    "id": "BANDIPUR",
+    "symbol": "BANDIPUR",
+    "website": "https://bandipurhill.com/",
+    "email": "information@bandipurhill.com",
+    "head_office_location": "Kathmandu, Nepal",
+    "contact_no": "065-580457",
+    "share_registrar": "Bandipur Cable Car and Tourism Limited",
+    "promoter_holding": "0.7929",
+    "public_holding": "0.18146",
+    "ceo": null,
+    "created_at": "2025-11-11T05:25:00.000000Z",
+    "updated_at": "2026-06-18T17:46:09.000000Z",
+    "stock_profile": "<p style=\"text-align: justify;\">Bandipur Cable Car &amp; Tourism Ltd. is a limited company registered with Government of Nepal, Ministry of Industry, Company Registrar Office, Kathmandu on 2078.05.13 BS under registration No. 270364/078/079 and PAN-600918925 having its registered office at Bandipur Rural Muncipality, Bandipur -4, Tanahun formerly Bandipur VDC Ward no.3, Tanahun and Corporate office at Kuleshwor-14, Kathmandu.</p><p style=\"text-align: justify;\">Bandipur Cable Car, initially designed to carry 500 passengers per hour with 23 gondolas, operates on an advanced monocable detachable gondola system. In response to increasing demand, boosting its capacity to 500 passengers per hour. With upgraded technology and infrastructure, the cable car now operates for up to 11 hours a day, providing efficient and reliable service to visitors.</p>",
+    "end_of_lock_period": "2028-09-15",
+    "listed_date": "2025-11-10",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": "2026-03-16",
+    "per_mega_watt_cost": null,
+    "normal_pay_back": null,
+    "discount_pay_back": null,
+    "installed_capacity": null,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9297
+  },
+  "promoter_holding": "0.7929",
+  "public_holding": "0.18146",
+  "listed_date": "2025-11-10",
+  "company_class": "G",
+  "sector_name": "HOTELS",
+  "sector_pe_avg": -1449.1674702398793,
+  "sector_pb_avg": 9.424338570171813,
+  "latest_eps": -0.76619209541037,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.0055782189001397,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -1.4005670343261,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.003982828928159,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.76599879399293,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 2600687090,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -16262390,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 11611290,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -21677765.87,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 15477849.57,
+      "financial_date": "2026-05-08"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.003821165600179,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.79217697756377,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.0048236261699128,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.52946925795053,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 2616949480,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -7491990,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 9457470,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -14983980,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 18914940,
+      "financial_date": "2026-02-12"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-12"
+    }
+  ],
+  "revenuettm_yoy_growth": 0,
+  "roe_ttm": 0,
+  "roa_ttm": -0.0055782189001397,
+  "net_margin_ttm": -1.4005670343261,
+  "asset_turnover_ttm": 0.003982828928159,
+  "eps_ttm": -0.76599879399293,
+  "eps_yoy_growth": 0,
+  "bvps": 2600687090,
+  "bvps_yoy_growth": 0,
+  "net_profit_till_qtr": -16262390,
+  "netprofitqtrly_yoy_growth": 0,
+  "revenue_till_qtr": 11611290,
+  "revenuetillqtr_yoy_growth": 0,
+  "net_profit_ttm": -21677765.87,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "revenue_ttm": 15477849.57,
+  "financial_date": "2026-05-08",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": -1086.1635899752,
+      "pb_ratio": 9.0536074449464,
+      "ps": 1198.5074626866,
+      "date": "2026-05-08"
+    },
+    {
+      "pe_ratio": null,
+      "pb_ratio": null,
+      "ps": null,
+      "date": "2026-02-12"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "42",
+        "quantity": 111088
+      },
+      {
+        "broker": "28",
+        "quantity": 50303
+      },
+      {
+        "broker": "74",
+        "quantity": 48808
+      }
+    ],
+    "mutual_fund_hold": 90230
+  },
+  "stock_info": {
+    "symbol": "BANDIPUR",
+    "type": "stock",
+    "full_name": "Bandipur Cable Car and Tourism Limited",
+    "sector": "Hotels",
+    "formatted_sector": "HOTELS",
+    "created_at": "2025-07-20T09:57:15.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stocks-v2/Jul2025/01K0KM8AST06DFAP6E09KXDTE1.png",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670399,
+      "symbol": "BANDIPUR",
+      "today_price": 770,
+      "percent_change": 0.64043915827996,
+      "volume": 10998,
+      "high": 788,
+      "low": 760.5,
+      "open": 762,
+      "close": 770,
+      "turn_over": 8458321.6,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 10998,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072587,
+      "symbol": "BANDIPUR",
+      "sector_name": "HOTELS",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": null,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": -0.0055782189001397,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 0,
+      "funda_summary": 0.125,
+      "ltp": 770,
+      "roe": 0,
+      "pe_ratio": -1005.2235147607,
+      "pb_ratio": 8.3789395824624,
+      "peg_ratio": null,
+      "graham_number": null,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 1,
+      "percent_change_daily": 0.64043915827996
+    },
+    "general_info": {
+      "id": "BANDIPUR",
+      "symbol": "BANDIPUR",
+      "website": "https://bandipurhill.com/",
+      "email": "information@bandipurhill.com",
+      "head_office_location": "Kathmandu, Nepal",
+      "contact_no": "065-580457",
+      "share_registrar": "Bandipur Cable Car and Tourism Limited",
+      "promoter_holding": "0.7929",
+      "public_holding": "0.18146",
+      "ceo": null,
+      "created_at": "2025-11-11T05:25:00.000000Z",
+      "updated_at": "2026-06-18T17:46:09.000000Z",
+      "stock_profile": "<p style=\"text-align: justify;\">Bandipur Cable Car &amp; Tourism Ltd. is a limited company registered with Government of Nepal, Ministry of Industry, Company Registrar Office, Kathmandu on 2078.05.13 BS under registration No. 270364/078/079 and PAN-600918925 having its registered office at Bandipur Rural Muncipality, Bandipur -4, Tanahun formerly Bandipur VDC Ward no.3, Tanahun and Corporate office at Kuleshwor-14, Kathmandu.</p><p style=\"text-align: justify;\">Bandipur Cable Car, initially designed to carry 500 passengers per hour with 23 gondolas, operates on an advanced monocable detachable gondola system. In response to increasing demand, boosting its capacity to 500 passengers per hour. With upgraded technology and infrastructure, the cable car now operates for up to 11 hours a day, providing efficient and reliable service to visitors.</p>",
+      "end_of_lock_period": "2028-09-15",
+      "listed_date": "2025-11-10",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": "2026-03-16",
+      "per_mega_watt_cost": null,
+      "normal_pay_back": null,
+      "discount_pay_back": null,
+      "installed_capacity": null,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9297
+    }
+  }
+}

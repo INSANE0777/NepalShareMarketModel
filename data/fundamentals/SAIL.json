@@ -1,0 +1,562 @@
+{
+  "symbol": "SAIL",
+  "funda_table": {
+    "id": 1072590,
+    "symbol": "SAIL",
+    "sector_name": "MANUFACTURE",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": 13.93273426137,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": 0.0089317671925915,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 2,
+    "funda_summary": 0,
+    "ltp": 955,
+    "roe": 0.014780134890808,
+    "pe_ratio": 582.62805989493,
+    "pb_ratio": 8.6113213164166,
+    "peg_ratio": null,
+    "graham_number": 63.953458441333,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 2,
+    "percent_change_daily": -0.93360995850622
+  },
+  "pe_ratio": 582.62805989493,
+  "pb_ratio": 8.6113213164166,
+  "roe": 0.014780134890808,
+  "roa": 0.0089317671925915,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": 63.953458441333,
+  "eps": 1.6391246246743,
+  "book_value": 110.90051862069,
+  "shares_outstanding": 16312500,
+  "mfi_14": 32.593932181645,
+  "52_week_high": 1555,
+  "52_week_low": 331.8,
+  "stocksGenralInfo": {
+    "id": "SAIL",
+    "symbol": "SAIL",
+    "website": "https://www.safnepal.com/",
+    "email": "info@safnepal.com",
+    "head_office_location": "Thirbam Sadak, Tangal Kathmandu, Nepal",
+    "contact_no": "+977-1-4512406, 4512216",
+    "share_registrar": "Shreenagar Agritech Industries Limited",
+    "promoter_holding": "0.8",
+    "public_holding": "0.0924",
+    "ceo": null,
+    "created_at": "2025-11-25T07:15:00.000000Z",
+    "updated_at": "2026-06-18T17:46:10.000000Z",
+    "stock_profile": "<p style=\"text-align: justify;\">Shreenagar Agritech Industries Ltd. (SAIL) is Nepal\u2019s leading Agri business company providing integrated services to the farmers with an aim of making every farmer a Shreekisan. Shreekisan is a term founded by SAIL, for progressive farmers who are empowered by Shreenagar to equip them with everything that takes their overall life, income and occupation to greater heights of success.</p><p style=\"text-align: justify;\">Starting from modest beginnings in 2002, Shreenagar Agro Farm has grown into Nepal&#039;s leading agri-business providing integrated services. The Company provides world class seed to farmers in the form of day old chicks and fingerlings and nutritious feed for excellent growth of chicks and fish. Shreenagar Agro build the capacity of farmers by training them and offering complete technical services including after sales and progress monitored through Shreenagar Agri Service Centre.</p>",
+    "end_of_lock_period": "2028-10-29",
+    "listed_date": "2025-11-21",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": null,
+    "normal_pay_back": null,
+    "discount_pay_back": null,
+    "installed_capacity": null,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9301
+  },
+  "promoter_holding": "0.8",
+  "public_holding": "0.0924",
+  "listed_date": "2025-11-21",
+  "company_class": "G",
+  "sector_name": "MANUFACTURE",
+  "sector_pe_avg": 578.498805241153,
+  "sector_pb_avg": 10.775038356194704,
+  "latest_eps": 1.6395346717752,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 1801582798.34,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 26738220.44,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 1351524980,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 20058680,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 1809064710,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 1.6391246246743,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.60180961440792,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.014841516284812,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.014780134890808,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.0089317671925915,
+      "financial_date": "2026-05-12"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 1757243900,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.017561481162128,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.010884602936763,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.018035367771087,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.60351433222294,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 1.9428377011494,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 1804662130,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 15846270,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 878621950,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 31692540,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-08"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.023966394968375,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 1701802760,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 37099160,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 425450690,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 9274790,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 1547965810,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 2.2742780076628,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.59599145232393,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.021799917635578,
+      "financial_date": "2025-11-16"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 1,
+      "value": 0.01299256457217,
+      "financial_date": "2025-11-16"
+    }
+  ],
+  "revenuettm_yoy_growth": 0,
+  "revenue_ttm": 1801582798.34,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "net_profit_ttm": 26738220.44,
+  "revenuetillqtr_yoy_growth": 0,
+  "revenue_till_qtr": 1351524980,
+  "netprofitqtrly_yoy_growth": 0,
+  "net_profit_till_qtr": 20058680,
+  "bvps_yoy_growth": 0,
+  "bvps": 1809064710,
+  "eps_yoy_growth": 0,
+  "eps_ttm": 1.6391246246743,
+  "asset_turnover_ttm": 0.60180961440792,
+  "net_margin_ttm": 0.014841516284812,
+  "roe_ttm": 0.014780134890808,
+  "roa_ttm": 0.0089317671925915,
+  "financial_date": "2026-05-12",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": 583.63084025453,
+      "pb_ratio": 10.249422006767,
+      "ps": 10.796509468994,
+      "date": "2026-05-12"
+    },
+    {
+      "pe_ratio": 659.28615364877,
+      "pb_ratio": 15.800712355527,
+      "ps": 13.898207610467,
+      "date": "2026-02-08"
+    },
+    {
+      "pe_ratio": 145.89245416878,
+      "pb_ratio": 3.4965161795143,
+      "ps": 3.1802933001054,
+      "date": "2025-11-16"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "60",
+        "quantity": 76786
+      },
+      {
+        "broker": "41",
+        "quantity": 17652
+      },
+      {
+        "broker": "74",
+        "quantity": 16998
+      }
+    ],
+    "mutual_fund_hold": 110727
+  },
+  "stock_info": {
+    "symbol": "SAIL",
+    "type": "stock",
+    "full_name": "Shreenagar Agritech Industries Ltd",
+    "sector": "Manufacturing And Processing",
+    "formatted_sector": "MANUFACTURE",
+    "created_at": "2023-08-30T09:35:08.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/August2023/nbZTVDqsRTJESHfksor1.JPG",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670303,
+      "symbol": "SAIL",
+      "today_price": 955,
+      "percent_change": -0.93360995850622,
+      "volume": 12236,
+      "high": 982,
+      "low": 948,
+      "open": 964,
+      "close": 955,
+      "turn_over": 11675943.3,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 12236,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": null,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072590,
+      "symbol": "SAIL",
+      "sector_name": "MANUFACTURE",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": 13.93273426137,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": 0.0089317671925915,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 2,
+      "funda_summary": 0,
+      "ltp": 955,
+      "roe": 0.014780134890808,
+      "pe_ratio": 582.62805989493,
+      "pb_ratio": 8.6113213164166,
+      "peg_ratio": null,
+      "graham_number": 63.953458441333,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 2,
+      "percent_change_daily": -0.93360995850622
+    },
+    "general_info": {
+      "id": "SAIL",
+      "symbol": "SAIL",
+      "website": "https://www.safnepal.com/",
+      "email": "info@safnepal.com",
+      "head_office_location": "Thirbam Sadak, Tangal Kathmandu, Nepal",
+      "contact_no": "+977-1-4512406, 4512216",
+      "share_registrar": "Shreenagar Agritech Industries Limited",
+      "promoter_holding": "0.8",
+      "public_holding": "0.0924",
+      "ceo": null,
+      "created_at": "2025-11-25T07:15:00.000000Z",
+      "updated_at": "2026-06-18T17:46:10.000000Z",
+      "stock_profile": "<p style=\"text-align: justify;\">Shreenagar Agritech Industries Ltd. (SAIL) is Nepal\u2019s leading Agri business company providing integrated services to the farmers with an aim of making every farmer a Shreekisan. Shreekisan is a term founded by SAIL, for progressive farmers who are empowered by Shreenagar to equip them with everything that takes their overall life, income and occupation to greater heights of success.</p><p style=\"text-align: justify;\">Starting from modest beginnings in 2002, Shreenagar Agro Farm has grown into Nepal&#039;s leading agri-business providing integrated services. The Company provides world class seed to farmers in the form of day old chicks and fingerlings and nutritious feed for excellent growth of chicks and fish. Shreenagar Agro build the capacity of farmers by training them and offering complete technical services including after sales and progress monitored through Shreenagar Agri Service Centre.</p>",
+      "end_of_lock_period": "2028-10-29",
+      "listed_date": "2025-11-21",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": null,
+      "normal_pay_back": null,
+      "discount_pay_back": null,
+      "installed_capacity": null,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9301
+    }
+  }
+}

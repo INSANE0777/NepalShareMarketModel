@@ -1,0 +1,7 @@
+[deploy]
+startCommand = "python run_api.py"
+healthcheckPath = "/health"
+healthcheckTimeout = 60
+
+[deploy.healthcheck]
+gracePeriodSeconds = 60

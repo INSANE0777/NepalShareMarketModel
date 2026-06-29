@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+.git
+.pi
+*.egg-info
+.venv
+venv
+catboost_info
+*.tmp
+tmp_*.json
+validation_june26.json
+scan_results.json
+data/cached_dataset.npz
+data/floorsheets/
+logs/

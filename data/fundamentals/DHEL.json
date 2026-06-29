@@ -1,0 +1,444 @@
+{
+  "symbol": "DHEL",
+  "funda_table": {
+    "id": 1072584,
+    "symbol": "DHEL",
+    "sector_name": "HYDROPOWER",
+    "created_at": null,
+    "updated_at": null,
+    "fundamenmtal_summary": null,
+    "discount_from_graham_num": null,
+    "pb_vs_sector": 2,
+    "peg_vs_sector": 0,
+    "dividend_yield_vs_sector": 0,
+    "roa_vs_sector": 2,
+    "roa": -0.014670261371426,
+    "yoy_vs_sector": 0,
+    "qoq_vs_sector": 0,
+    "roe_vs_sector": 0,
+    "funda_summary": 0.125,
+    "ltp": 595,
+    "roe": 0,
+    "pe_ratio": -137.36860635588,
+    "pb_ratio": 4.6477669944951,
+    "peg_ratio": null,
+    "graham_number": null,
+    "total_dividend_payout_ratio": 0,
+    "total_dividend_to_ltp": 0,
+    "pe_vs_sector": 1,
+    "percent_change_daily": 0.50675675675676
+  },
+  "pe_ratio": -137.36860635588,
+  "pb_ratio": 4.6477669944951,
+  "roe": 0,
+  "roa": -0.014670261371426,
+  "dividend_yield": null,
+  "peg_ratio": null,
+  "graham_number": null,
+  "eps": -4.3314117816594,
+  "book_value": 128.0184657933,
+  "shares_outstanding": 10305000,
+  "mfi_14": 52.287578932615,
+  "52_week_high": 851,
+  "52_week_low": 442.4,
+  "stocksGenralInfo": {
+    "id": "DHEL",
+    "symbol": "DHEL",
+    "website": "https://www.daramkholahydro.com.np/",
+    "email": "daramkholahydroenergy@gmail.com",
+    "head_office_location": "Opposite of NEA Thapathali.",
+    "contact_no": "+977-1-4246045",
+    "share_registrar": "LS Capital Limited",
+    "promoter_holding": "0.6167",
+    "public_holding": "0.2691",
+    "ceo": null,
+    "created_at": "2025-11-06T05:38:00.000000Z",
+    "updated_at": "2026-06-18T17:46:09.000000Z",
+    "stock_profile": "<p style=\"text-align: justify;\">Daram Khola Hydroelectric Project is a run-of-river project located in Galkot-11 of Baglung district and utilizes the water from Daram Khola, the project has an installed capacity of 9.6 MW. The project comprises diversion weir with Undersluice, intake arrangements followed by settling basin, headrace pressure pipe, surge-tank followed by penstock pipe and powerhouse, tailrace canal and switchyards. The generated power will be connected to 33 kV Harichaur Sub-station. The company has to construct 14 km long 33 kV transmission lines from powerhouse to the Harichaur substation in Baglung district.</p><p style=\"text-align: justify;\">The project\u2019s Headworks site is accessible from Bhalupaile, 50 km towards Burtibang from Baglung, of Madya Pahadi Lok Marga in the Baglung district. An earthen road of 600m length has been constructed to connect the Headworks and 400m length has been constructed to connect the powerhouse form this Rajmarga.</p><p></p>",
+    "end_of_lock_period": "2028-08-04",
+    "listed_date": "2025-11-05",
+    "price_before_1_month": null,
+    "price_after_1_month": null,
+    "top_buyer_for_lock": null,
+    "top_seller_for_lock": null,
+    "mf_lock_date": null,
+    "per_mega_watt_cost": 24.79,
+    "normal_pay_back": 9.83,
+    "discount_pay_back": 17.9,
+    "installed_capacity": 9.6,
+    "operation_date": null,
+    "company_class": "G",
+    "security_id": 9293
+  },
+  "promoter_holding": "0.6167",
+  "public_holding": "0.2691",
+  "listed_date": "2025-11-05",
+  "company_class": "G",
+  "sector_name": "HYDROPOWER",
+  "sector_pe_avg": -317.37578724142946,
+  "sector_pb_avg": 5.01144994168394,
+  "latest_eps": -4.3324950347728,
+  "fiscal_year": "082-083",
+  "quarter": 3,
+  "quartesGrowths": [
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.014670261371426,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -0.38814213854631,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0.037796105896592,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -4.3314117816594,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 1319230290,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -33484770,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 86269350,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": -44635198.41,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 0,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 3,
+      "value": 114997043.55,
+      "financial_date": "2026-05-13"
+    },
+    {
+      "particulars": "roe_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "roa_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.0056973242850502,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "net_margin_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -0.19418134742698,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "asset_turnover_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0.029340224282832,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "eps_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -1.6511945657448,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "eps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "bvps",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 1352715060,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "bvps_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "net_profit_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -8507780,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "netprofitqtrly_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "revenue_till_qtr",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 43813580,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "revenuetillqtr_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "net_profit_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": -17015560,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "netprofitttmqtrl_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "revenue_ttm",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 87627160,
+      "financial_date": "2026-02-13"
+    },
+    {
+      "particulars": "revenuettm_yoy_growth",
+      "fiscal_year": "082-083",
+      "quarter": 2,
+      "value": 0,
+      "financial_date": "2026-02-13"
+    }
+  ],
+  "revenuettm_yoy_growth": 0,
+  "roe_ttm": 0,
+  "roa_ttm": -0.014670261371426,
+  "net_margin_ttm": -0.38814213854631,
+  "asset_turnover_ttm": 0.037796105896592,
+  "eps_ttm": -4.3314117816594,
+  "eps_yoy_growth": 0,
+  "bvps": 1319230290,
+  "bvps_yoy_growth": 0,
+  "net_profit_till_qtr": -33484770,
+  "netprofitqtrly_yoy_growth": 0,
+  "revenue_till_qtr": 86269350,
+  "revenuetillqtr_yoy_growth": 0,
+  "net_profit_ttm": -44635198.41,
+  "netprofitttmqtrl_yoy_growth": 0,
+  "revenue_ttm": 114997043.55,
+  "financial_date": "2026-05-13",
+  "otherQuartGrowths": [
+    {
+      "pe_ratio": -360.34517817809,
+      "pb_ratio": 4.532717333686,
+      "ps": 70.235294117647,
+      "date": "2026-05-13"
+    },
+    {
+      "pe_ratio": -441.49854603668,
+      "pb_ratio": 5.5535309853061,
+      "ps": null,
+      "date": "2026-02-13"
+    }
+  ],
+  "otherHoldings": {
+    "brk_holding": [
+      {
+        "broker": "29",
+        "quantity": 29834
+      },
+      {
+        "broker": "20",
+        "quantity": 26451
+      },
+      {
+        "broker": "74",
+        "quantity": 23414
+      }
+    ],
+    "mutual_fund_hold": 41297
+  },
+  "stock_info": {
+    "symbol": "DHEL",
+    "type": "stock",
+    "full_name": "Daramkhola Hydro Energy Limited",
+    "sector": "Hydro Power",
+    "formatted_sector": "HYDROPOWER",
+    "created_at": "2025-06-23T06:31:00.000000Z",
+    "updated_at": "2026-06-26T10:19:29.000000Z",
+    "image": "stock-full-names/June2025/i75ezTjGTrmcpw4HSmGu.webp",
+    "is_active": true,
+    "latest_todayprice": {
+      "id": 47670605,
+      "symbol": "DHEL",
+      "today_price": 595,
+      "percent_change": 0.50675675675676,
+      "volume": 9290,
+      "high": 604,
+      "low": 586.1,
+      "open": 586.1,
+      "close": 595,
+      "turn_over": 5516660,
+      "created_at": "2026-06-26T09:14:59.000000Z",
+      "updated_at": "2026-06-26T09:56:00.000000Z",
+      "actual_volume": 9290,
+      "from_history": true,
+      "ltv": null,
+      "previous_close": 2651.3659561693,
+      "last_negative_val": 0
+    },
+    "funda_table": {
+      "id": 1072584,
+      "symbol": "DHEL",
+      "sector_name": "HYDROPOWER",
+      "created_at": null,
+      "updated_at": null,
+      "fundamenmtal_summary": null,
+      "discount_from_graham_num": null,
+      "pb_vs_sector": 2,
+      "peg_vs_sector": 0,
+      "dividend_yield_vs_sector": 0,
+      "roa_vs_sector": 2,
+      "roa": -0.014670261371426,
+      "yoy_vs_sector": 0,
+      "qoq_vs_sector": 0,
+      "roe_vs_sector": 0,
+      "funda_summary": 0.125,
+      "ltp": 595,
+      "roe": 0,
+      "pe_ratio": -137.36860635588,
+      "pb_ratio": 4.6477669944951,
+      "peg_ratio": null,
+      "graham_number": null,
+      "total_dividend_payout_ratio": 0,
+      "total_dividend_to_ltp": 0,
+      "pe_vs_sector": 1,
+      "percent_change_daily": 0.50675675675676
+    },
+    "general_info": {
+      "id": "DHEL",
+      "symbol": "DHEL",
+      "website": "https://www.daramkholahydro.com.np/",
+      "email": "daramkholahydroenergy@gmail.com",
+      "head_office_location": "Opposite of NEA Thapathali.",
+      "contact_no": "+977-1-4246045",
+      "share_registrar": "LS Capital Limited",
+      "promoter_holding": "0.6167",
+      "public_holding": "0.2691",
+      "ceo": null,
+      "created_at": "2025-11-06T05:38:00.000000Z",
+      "updated_at": "2026-06-18T17:46:09.000000Z",
+      "stock_profile": "<p style=\"text-align: justify;\">Daram Khola Hydroelectric Project is a run-of-river project located in Galkot-11 of Baglung district and utilizes the water from Daram Khola, the project has an installed capacity of 9.6 MW. The project comprises diversion weir with Undersluice, intake arrangements followed by settling basin, headrace pressure pipe, surge-tank followed by penstock pipe and powerhouse, tailrace canal and switchyards. The generated power will be connected to 33 kV Harichaur Sub-station. The company has to construct 14 km long 33 kV transmission lines from powerhouse to the Harichaur substation in Baglung district.</p><p style=\"text-align: justify;\">The project\u2019s Headworks site is accessible from Bhalupaile, 50 km towards Burtibang from Baglung, of Madya Pahadi Lok Marga in the Baglung district. An earthen road of 600m length has been constructed to connect the Headworks and 400m length has been constructed to connect the powerhouse form this Rajmarga.</p><p></p>",
+      "end_of_lock_period": "2028-08-04",
+      "listed_date": "2025-11-05",
+      "price_before_1_month": null,
+      "price_after_1_month": null,
+      "top_buyer_for_lock": null,
+      "top_seller_for_lock": null,
+      "mf_lock_date": null,
+      "per_mega_watt_cost": 24.79,
+      "normal_pay_back": 9.83,
+      "discount_pay_back": 17.9,
+      "installed_capacity": 9.6,
+      "operation_date": null,
+      "company_class": "G",
+      "security_id": 9293
+    }
+  }
+}
